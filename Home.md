@@ -29,7 +29,8 @@ TODO
 TODO
 
 <h2 id="architecture">Software architecture</h2>
-TODO
+TODO  
+![Design diagram](wiki/design.png)
 
 <h2 id="license">License</h2>
 TODO
