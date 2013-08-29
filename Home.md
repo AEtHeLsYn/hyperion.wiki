@@ -1,8 +1,30 @@
 Welcome to the hyperion wiki!
 # Index
-[Software](#Software)
+[Introduction](#Introduction)
 
-[Hardware](wiki/Hardware)
+[Installation](#Installation)
 
+[Configuration](#Configuration)
 
-# Software
+[Android remote](#Android remote)
+
+[Command line utility](#Command line utility)
+
+[Hardware](#Hardware)
+
+[Software architecture](#Software architecture)
+
+# Introduction
+
+# Installation
+
+# Configuration
+
+# Android remote
+
+# Command line utility
+
+# Hardware
+
+# Software architecture
+
