@@ -6,7 +6,7 @@ Welcome to the hyperion wiki!
 
 [Configuration](#Configuration)
 
-[Android remote](#Android remote)
+[Android remote](#android-remote)
 
 [Command line utility](#Command line utility)
 
