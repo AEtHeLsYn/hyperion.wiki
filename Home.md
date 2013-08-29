@@ -1,4 +1,4 @@
-Welcome to the hyperion wiki!
+Welcome to the Hyperion wiki!
 # Index
 [Introduction](#intro)  
 [Installation](#install)  
