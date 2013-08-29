@@ -8,6 +8,7 @@ Welcome to the Hyperion wiki!
 [Command line utility](#utility)  
 [Hardware](#hardware)  
 [Software architecture](#architecture)  
+[License](#license)  
 
 <h2 id="intro">Introduction</h2>
 TODO
@@ -28,4 +29,7 @@ TODO
 TODO
 
 <h2 id="architecture">Software architecture</h2>
+TODO
+
+<h2 id="license">License</h2>
 TODO
