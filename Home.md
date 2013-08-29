@@ -1,6 +1,6 @@
 Welcome to the Hyperion wiki!
 
-<h1>Index</h1>
+<h2>Index</h2>
 [Introduction](#intro)  
 [Installation](#install)  
 [Configuration](#config)  
@@ -9,23 +9,23 @@ Welcome to the Hyperion wiki!
 [Hardware](#hardware)  
 [Software architecture](#architecture)  
 
-<h1 id="intro">Introduction</h1>
+<h2 id="intro">Introduction</h2>
 TODO
 
-<h1 id="install">Installation</h1>
+<h2 id="install">Installation</h2>
 TODO
 
-<h1 id="config">Configuration</h1>
+<h2 id="config">Configuration</h2>
 TODO
 
-<h1 id="android">Android remote</h1>
+<h2 id="android">Android remote</h2>
 TODO
 
-<h1 id="utility">Command line utility</h1>
+<h2 id="utility">Command line utility</h2>
 TODO
 
-<h1 id="hardware">Hardware</h1>
+<h2 id="hardware">Hardware</h2>
 TODO
 
-<h1 id="architecture">Software architecture</h1>
+<h2 id="architecture">Software architecture</h2>
 TODO
