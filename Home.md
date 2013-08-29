@@ -1,6 +1,6 @@
 Welcome to the Hyperion wiki!
 
-## Index
+<h1>Index</h1>
 [Introduction](#intro)  
 [Installation](#install)  
 [Configuration](#config)  
