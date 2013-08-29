@@ -2,7 +2,7 @@ Welcome to the hyperion wiki!
 # Index
 [Software](#Software)
 
-[Hardware](Hardware)
+[Hardware](wiki/Hardware)
 
 
 # Software
