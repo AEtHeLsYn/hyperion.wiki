@@ -8,9 +8,6 @@ Welcome to the hyperion wiki!
 [Hardware](#hardware)  
 [Software architecture](#architecture)  
 
-
-
-
 <h1 id="intro">Introduction</h1>
 
 <h1 id="install">Installation</h1>
