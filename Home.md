@@ -30,7 +30,7 @@ TODO
 
 <h2 id="architecture">Software architecture</h2>
 TODO
-<img src="wiki/design.png" alt="Design diagram" style="width: 200px;"/>
+<img src="wiki/design.png" alt="Design diagram" width="200"/>
 
 <h2 id="license">License</h2>
 TODO
