@@ -34,7 +34,7 @@ Color transformation can be applied to adjust the values written to the led devi
 
 <h4>Usage</h4>
 ```Shell
-Usage: ./hyperion-remote [OPTIONS]
+Usage: hyperion-remote [OPTIONS]
 
 Parameters:
     -a, --address <arg>       Set the address of the hyperion server [default: localhost:19444]
