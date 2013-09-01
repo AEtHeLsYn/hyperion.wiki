@@ -1,2 +1,2 @@
 TODO  
-![Design diagram](wiki/design.png)
+![Design diagram](design.png)
