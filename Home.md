@@ -1,14 +1,18 @@
 Welcome to the Hyperion wiki!
 
+<h2>Introduction</h2>
+TODO
+
+<h2>License</h2>
+TODO
+
 <h2>Index</h2>
-[Introduction](#intro)  
 [Command line utility](wiki/command-line-utility)  
-[Android remote](#android)  
-[Hardware](#hardware)  
-[Installation](#install)  
-[Configuration](#config)  
-[Software architecture](#architecture)  
-[License](#license)  
+[Android remote](wiki/android-remote)  
+[Hardware](wiki/hardware)  
+[Installation](wiki/installation)  
+[Configuration](wiki/configuration)  
+[Software architecture](wiki/software-architecture)  
 
 <h2 id="intro">Introduction</h2>
 TODO
