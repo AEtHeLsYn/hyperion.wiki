@@ -1,5 +1,8 @@
 Hyperion comes with a simple command line utility, _hyperion-remote_, to send command to the Hyperion server using the Json interface.  
 
+<h4>Json interface</h4>
+The Json interface provided by the server is a simple text base interface where messages are newline separated. The format of each message can simply be seen by running the _hyperion-remote_ with the --print options to display the messages which are exchanged between the client and the server.
+
 <h4>Setting the leds</h4>
 The leds can be set using the color or image command. The color command will set all leds to the same color and the image command will read an image file and set all leds according to this image. Both commands can optionally be given a priority and/or a duration. When no duration is given, a clear command is needed to switch the leds off again.
 
