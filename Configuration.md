@@ -4,7 +4,8 @@ The Hyperion daemon uses a JSON based configuration file. Hyperion uses a librar
 Hyperion comes with a tool, _HyperCon_, for easy building of configuration files.
 
 The tool simplifies the process of defining a correct basic configuration file. Fine tuning of device and setup specific configuration should be completed by 'hand'. 
-github.com/tvdzwan/hyperion/tree/master/deploy/HyperCon.jar
+
+[github.com/tvdzwan/hyperion/tree/master/deploy/HyperCon.jar](HyperCon.jar)
 ![Main screen](hypercon_mainscreen_01.png)
 
 <h4>Example configuration file</h4>
