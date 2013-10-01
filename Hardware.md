@@ -3,8 +3,7 @@ The leds are connected to the SPI interface of the Raspberry Pi. The diagram bel
 ![Connection WS2801 to Pi](hardware_ws2801_connection.png)
 
 <h4>Buffering the data lines?</h4>
-Most people connect their led string directly to the GPIO of the Raspberry Pi. This appears to be working for (almost?) all people. According to the [datasheet of the WS2801](http://www.adafruit.com/datasheets/WS2801.pdf) the data lines require 0.8*Vdd=4V for an input voltage to be considered as a high bit. This means that the 3.3V output of the GPIO is below the specs. Therefore, we decided to insert a line buffer between the GPIO and the led string based on a simple 74HCT series IC (using cascaded AND/OR/NAND/NOR ports). A similar solution providing the same kind of buffering can be obtained from here:
-http://www.hackerspaceshop.com/raspberrypi-ws2801.html (and probably also from other shops).
+Most people connect their led string directly to the GPIO of the Raspberry Pi. This appears to be working for (almost?) all people. According to the [datasheet of the WS2801](http://www.adafruit.com/datasheets/WS2801.pdf) the data lines require 0.8*Vdd=4V for an input voltage to be considered as a high bit. This means that the 3.3V output of the GPIO is below the specs. Therefore, we decided to insert a line buffer between the GPIO and the led string based on a simple 74HCT series IC (using cascaded AND/OR/NAND/NOR ports). A similar solution providing the same kind of buffering can be obtained from [HackerspaceShop.com](http://www.hackerspaceshop.com/raspberrypi-ws2801.html) and probably also from other shops.
 
 <h4>Physical mounting</h4>
 Attaching the leds behind the TV can be done in many ways: from simple cardboard frames to solid frames from aluminum profiles. We have chosen to create our frame from tubes for electrical wiring. A photo showing the result is shown below.
