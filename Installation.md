@@ -1,13 +1,15 @@
 The installation of hyperion consists of several steps:
-1. installation of the hyperiond and hyperion-remote (default installed to '/usr/bin')
-2. configuration file for the hyperion daemon (default file '/etc/hyperion.config.json')
-3. add hyperiond as a os-service (default hyperion.conf in '/etc/init')
-4. start the hyperion service ('initctl start hyperion')
-5. test the service and the hardware ('hyperion-remote TODO')
+
+1. installation of the hyperiond and hyperion-remote (default installed to '/usr/bin').
+2. configuration file for the hyperion daemon (default file '/etc/hyperion.config.json').
+3. add hyperiond as a os-service (default hyperion.conf in '/etc/init').
+4. start the hyperion service ('initctl start hyperion').
+5. test the service and the hardware ('hyperion-remote TODO').
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
 ```
 wget github.com/tvdzwan/hyperion/tree/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
+hyperion-remote TODO
 ```
 It is important before running the install, to disable 'boblight'. Hyperion and boblight use the same device which leads to a conflict if both are on.
