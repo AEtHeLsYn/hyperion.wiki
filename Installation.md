@@ -12,4 +12,4 @@ wget github.com/tvdzwan/hyperion/tree/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
 hyperion-remote TODO
 ```
-It is important before running the install, to disable 'boblight'. Hyperion and boblight use the same device which leads to a conflict if both are on.
+In almost all cases is it important, before running the install, to disable 'boblight'. Hyperion and boblight most likely use the same device which leads to a conflict if both are on.
