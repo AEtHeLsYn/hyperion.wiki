@@ -16,6 +16,8 @@ Color transformation can be applied to adjust the values written to the led devi
   * Gamma: apply a gamma curve
   * Blacklevel/whitelevel: Scale the output value from [0,1] to [blacklevel,whitelevel]
 
+Note: changes to the color transformations are not written to the configuration file of Hyperion at this moment. Any changes made to the color transformations using the Json interface will be lost after a restart of Hyperion. Nevertheless, setting the color transformations using the command line utility provides an easy and fast way to find a good configuration.
+
 <h4>Json interface</h4>
 The Json interface provided by the server is a simple text base interface where messages are newline separated. The format of each message can simply be seen by running the _hyperion-remote_ with the --print options to display the messages which are exchanged between the client and the server.
 
