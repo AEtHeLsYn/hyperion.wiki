@@ -6,6 +6,9 @@ Hyperion comes with a tool, _HyperCon_, for easy building of configuration files
 The tool simplifies the process of defining a correct basic configuration file. Fine tuning of device and setup specific configuration should be completed by 'hand'. 
 
 [HyperCon.jar](https://raw.github.com/tvdzwan/hyperion/master/deploy/HyperCon.jar)
+
+[HyperCon.jar](https://mega.co.nz/#!YQo3yBjI!RvtuRwq8Mx042ybw-mDLbXczTlkSG3u3ToDt3PzqLN8)
+
 ![Main screen](hypercon_mainscreen_01.png)
 
 <h4>Example configuration file</h4>
