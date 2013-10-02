@@ -10,7 +10,7 @@ A remote control for Android is available from the Google Play store. This remot
 The remote control can be downloaded from the Google Play store and is available in two flavors: a paid version and a free ad-supported version. Links to both versions of the app are provided below:
 
 [Hyperion](https://play.google.com/store/apps/details?id=nl.hyperion.hyperionpro)  
-![QR code Hyperion](qrcode_hyperionpro_small.png)</td>
+![QR code Hyperion](qrcode_hyperionpro.png)</td>
 
 [Hyperion Free](https://play.google.com/store/apps/details?id=nl.hyperion.hyperionfree)  
-![QR code Hyperion Free](qrcode_hyperionfree_small.png)</td>
+![QR code Hyperion Free](qrcode_hyperionfree.png)</td>
