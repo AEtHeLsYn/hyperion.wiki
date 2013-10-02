@@ -20,7 +20,7 @@ The installation of hyperion consists of several steps:
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
 ```
-wget github.com/tvdzwan/hyperion/tree/master/bin/install_hyperion.sh
+wget raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
 hyperion-remote TODO
 ```
