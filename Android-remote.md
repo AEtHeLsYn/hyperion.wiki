@@ -1,4 +1,4 @@
-A remote control for Android is available from the Android Play store. This remote control can be used to set the leds to a static color. No connection with the Hyperion server needs to be maintained in order for the leds to stay on or to switch off after the optionally provided timeout.
+A remote control for Android is available from the Google Play store. This remote control can be used to set the leds to a static color. No connection between the Hyperion remote and the Hyperion server needs to be present in order for the leds to stay on or to switch off after the optionally provided timeout.
 
 <h4>Screenshots</h4>
 
@@ -7,7 +7,7 @@ A remote control for Android is available from the Android Play store. This remo
 
 <h4>Google play</h4>
 
-The remote control can be downloaded from the Android Play store and is available in two flavors: a paid version and a free ad-supported version. Links to the two versions of the app are provided below:
+The remote control can be downloaded from the Google Play store and is available in two flavors: a paid version and a free ad-supported version. Links to the two versions of the app are provided below:
 
 [Hyperion](https://play.google.com/store/apps/details?id=nl.hyperion.hyperionpro)  
 ![QR code Hyperion](qrcode_hyperionpro_small.png)</td>
