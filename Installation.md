@@ -1,5 +1,5 @@
 <h4>Prerequisites</h4>
-Hyperion make use of QT libraries ([qt-project.org](qt-project.org)). This can be installed using the following command:
+Hyperion make use of QT libraries ([qt-project.org](qt-project.org)). These can be installed using the following command:
 ```
 sudo apt-get install libqtcore4 libqtgui4 libqt4-network 
 ```
