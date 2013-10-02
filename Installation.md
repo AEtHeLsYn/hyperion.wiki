@@ -1,7 +1,7 @@
 <h4>Prerequisites</h4>
 Hyperion make use of QT libraries ([qt-project.org](qt-project.org)). These can be installed using the following command:
 ```
-sudo apt-get install libqtcore4 libqtgui4 libqt4-network 
+sudo apt-get install libqtcore4 libqtgui4 libqt4-network ca-certificates
 ```
 In almost all cases is it important, before running the install, to make sure 'boblight' is disabled. Hyperion and boblight most likely use the same device which leads to a conflict if both are on. Boblight can be disabled in the Raspbmc settings menu. 
 To temporarily disable boblight run (boblight will restart on reboot):
@@ -20,7 +20,7 @@ The installation of hyperion consists of several steps:
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
 ```
-wget --no-check-certificate raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
+wget raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
 hyperion-remote TODO
 ```
