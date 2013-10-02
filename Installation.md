@@ -22,5 +22,5 @@ All these steps are wrapped into a single installation script available from the
 ```
 wget raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
-hyperion-remote TODO
+hyperion-remote -p 50 -c red
 ```
