@@ -22,7 +22,7 @@ All these steps are wrapped into a single installation script available from the
 wget raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
 ```
-Note that the installed configuration file may need some changes dependent on your hardware setup. See the configuration page for more information.
+Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](wiki/configuration) for more information.
 
 <h4>Test installation</h4>
 Test the installation by checking if data can be send to Hyperion. For example try setting all leds to red:
