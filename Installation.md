@@ -16,11 +16,16 @@ The installation of hyperion consists of several steps:
 2. configuration file for the hyperion daemon (default file '/etc/hyperion.config.json').
 3. add hyperiond as a os-service (default hyperion.conf in '/etc/init').
 4. start the hyperion service ('initctl start hyperion').
-5. test the service and the hardware ('hyperion-remote TODO').
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
 ```
 wget raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo ./install_hyperion.sh
+```
+Note that the installed configuration file may need some changes dependent on your hardware setup. See the configuration page for more information.
+
+<h4>Test installation</h4>
+Test the installation by checking if data can be send to Hyperion. For example try setting all leds to red:
+```
 hyperion-remote -p 50 -c red
 ```
