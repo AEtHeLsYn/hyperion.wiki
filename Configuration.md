@@ -15,10 +15,12 @@ The following part shows an example of a configuration similar to the ones creat
 {
 	/// Device configuration contains the following fields: 
 	/// * 'name'   : The user friendly name of the device (only used for display purposes)
-	/// * 'type'   : The type of the device or leds (known types for now are 'ws2801', 'test' and 'none')
+	/// * 'type'   : The type of the device or leds (known types for now are 'ws2801', 'test' and 
+	///              'none')
 	/// * 'output' : The output specification depends on selected device
 	///              - 'ws2801' this is the device (eg '/dev/spidev0.0')
-	///              - 'test' this is the file used to write test output (eg '/home/pi/hyperion.out')
+	///              - 'test' this is the file used to write test output (eg 
+	///                '/home/pi/hyperion.out')
 	/// * 'rate'   : The baudrate of the output to the device (only applicable for 'ws2801')
 	"device" :
 	{
@@ -28,12 +30,16 @@ The following part shows an example of a configuration similar to the ones creat
 		"rate"   : 48000
 	},
 
-	/// Color manipulation configuration used to tune the output colors to specific surroundings. Contains the following fields:
-	///  * 'hsv' : The manipulation in the Hue-Saturation-Value color domain with the following tuning parameters:
+	/// Color manipulation configuration used to tune the output colors to specific surroundings. 
+	/// Contains the following fields:
+	///  * 'hsv' : The manipulation in the Hue-Saturation-Value color domain with the following 
+	///            tuning parameters:
 	///            - 'saturationGain' The gain adjustement of the saturation
 	///            - 'valueGain'      The gain adjustement of the value
-	///  * 'red'/'green'/'blue' : The manipulation in the Red-Green-Blue color domain with the following tuning parameters for each channel:
-	///            - 'threshold'  The minimum required input value for the channel to be on (else zero)
+	///  * 'red'/'green'/'blue' : The manipulation in the Red-Green-Blue color domain with the 
+	///                           following tuning parameters for each channel:
+	///            - 'threshold'  The minimum required input value for the channel to be on (else 
+	///              zero)
 	///            - 'gamma'      The gamma-curve correction factor
 	///            - 'blacklevel' The lowest possible value (when the channel is black)
 	///            - 'whitelevel' The highest possible value (when the channel is white)
@@ -103,7 +109,8 @@ The following part shows an example of a configuration similar to the ones creat
 		}
 	],
 
-	/// The configuration of the XBMC connection used to enable and disable the frame-grabber. Contains the following fields: 
+	/// The configuration of the XBMC connection used to enable and disable the frame-grabber. 
+	/// Contains the following fields: 
 	///  * enable       : Flag for enabling or disabling the XBMC-based frame grabbing
 	///  * xbmcAddress  : The IP address of the XBMC-host
 	///  * xbmcTcpPort  : The TCP-port of the XBMC-server
