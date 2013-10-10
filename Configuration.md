@@ -3,13 +3,14 @@ The Hyperion daemon uses a JSON based configuration file. Hyperion uses a librar
 <h4>HyperCon, config builder</h4>
 Hyperion comes with a tool, _HyperCon_, for easy building of configuration files.
 
-The tool simplifies the process of defining a correct basic configuration file. Fine tuning of device and setup specific configuration should be completed by 'hand'. 
+The tool simplifies the process of defining a correct basic configuration file. Fine tuning of device and setup specific configuration should be completed by 'hand'. On the left-side of the application-window the configuration of the led's around the TV can be configured. On the right-side an example is rendered of the TV setup. The image used can be selected by clicking on the TV with the right-mouse button.
 
 [HyperCon.jar](https://raw.github.com/tvdzwan/hyperion/master/deploy/HyperCon.jar)
 
 ![Main screen](hypercon_mainscreen_01.png)
 
 <h4>Example configuration file</h4>
+The following part shows an example of a configuration similar to the ones created by HyperCon. For convenience not all led's are included.
 ```javascript
 {
 	/// Device configuration contains the following fields: 
