@@ -36,3 +36,10 @@ Test the installation by checking if data can be send to Hyperion. For example t
 ```
 hyperion-remote -p 50 -c red
 ```
+
+<h4>Disable Hyperion</h4>
+The script in /etc/init will start Hyperion on each boot. If you want to disable Hyperion or switch back to Boblight simply stop Hyperion and delete this script:
+```
+sudo initctl stop hyperion
+rm /etc/init/hyperion.conf
+```
