@@ -1,6 +1,4 @@
-Welcome to the Hyperion wiki!
-
-[Introduction](Home#introduction)  
+[Introduction](wiki#introduction)  
 [Command line utility](wiki/command-line-utility)  
 [Android remote](wiki/android-remote)  
 [Hardware](wiki/hardware)  
