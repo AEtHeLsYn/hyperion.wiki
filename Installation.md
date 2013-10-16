@@ -2,8 +2,10 @@
 Hyperion make use of some external libraries.
 * The [QT libraries](http://qt-project.org) are used as a basis for the application.
 * The [protocol buffer](http://code.google.com/p/protobuf) libraries are required for the proto server.
+* Default set of CA-certificates to allow download from github.
 All of these can be installed using the following command:
 ```
+sudo apt-get update
 sudo apt-get install libqtcore4 libqtgui4 libqt4-network libprotobuf7 ca-certificates
 ```
 In almost all cases is it important, before running the install, to make sure 'boblight' is disabled. Hyperion and boblight most likely use the same device which leads to a conflict if both are on. Boblight can be disabled in the Raspbmc settings menu. 
