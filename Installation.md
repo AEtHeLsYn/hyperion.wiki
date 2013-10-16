@@ -32,9 +32,9 @@ sudo sh ./install_hyperion.sh
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information.
 
 <h4>Test installation</h4>
-Test the installation by checking if data can be send to Hyperion. For example try setting all leds to red:
+Test the installation by checking if data can be send to Hyperion. For example try setting all leds to red for 5 seconds:
 ```
-hyperion-remote -p 50 -c red
+hyperion-remote --priority 50 --color red --duration 5000
 ```
 
 <h4>Disable Hyperion</h4>
