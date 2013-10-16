@@ -47,7 +47,7 @@ The following part shows an example of a configuration similar to the ones creat
     "color" :
     {
         "hsv" : {
-            "saturationGain" : 1.5,
+            "saturationGain" : 1.0,
             "valueGain"      : 1.5
         },
         "red" :
@@ -55,7 +55,7 @@ The following part shows an example of a configuration similar to the ones creat
             "threshold"  : 0.1,
             "gamma"      : 2.0,
             "blacklevel" : 0.0,
-            "whitelevel" : 1.0
+            "whitelevel" : 0.8
         },
         "green" :
         {
