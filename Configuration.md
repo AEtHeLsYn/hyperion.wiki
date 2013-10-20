@@ -9,6 +9,22 @@ The tool simplifies the process of defining a correct basic configuration file. 
 
 ![Main screen](hypercon_mainscreen_01.png)
 
+Settings to specify the led layout:
+* Direction: the direction in which the led are layout.
+* Led in top corner: true if you have a led in the top corners.
+* Led in bottom corner: true if you have a led in the bottom corners.
+* Horizontal#: The number of leds you have horizontally on the top and bottom. This excludes any corner leds. If you have less leds on the bottom then take note of the bottom gap setting.
+* Vertical#: The number of leds you have vertically on the sides. This excludes any corner leds.
+* bottom gap#: The number of leds missing in the bottom row. The amount of leds you specify here are taken from the middle of the bottom row with leds.
+* 1st LED offset: This specifies where you start counting the leds. The offset is an offset from the led on the top left.
+
+Settings to specify the integration area of the leds:
+* horizontal depth: The percentage of the screen height which is used for determining the color of the leds on the top and the bottom. For example 5% means that the top 5% and the bottom 5% is used.
+* vertical depth: The percentage of the screen width which is used for determining the color of the leds on the sides.
+* horizontal gap: The percentage of the screen height which is skipped for the top and the bottom leds before the integration area begins.
+* vertical gap: The percentage of the screen width which is skipped for the side leds before the integration area begins.
+* overlap: The overlap between integration areas. For example 100% overlap means that a led its entire integration area with the neighboring leds (Half with each neighbor)
+
 <h4>Example configuration file</h4>
 The following part shows an example of a configuration similar to the ones created by HyperCon. For convenience not all led's are included.
 ```javascript
