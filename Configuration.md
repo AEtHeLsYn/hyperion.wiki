@@ -13,9 +13,9 @@ Settings to specify the led layout:
 * Direction: the direction in which the led are layout.
 * Led in top corner: true if you have a led in the top corners.
 * Led in bottom corner: true if you have a led in the bottom corners.
-* Horizontal#: The number of leds you have horizontally on the top and bottom. This excludes any corner leds. If you have less leds on the bottom then take note of the bottom gap setting.
-* Vertical#: The number of leds you have vertically on the sides. This excludes any corner leds.
-* bottom gap#: The number of leds missing in the bottom row. The amount of leds you specify here are taken from the middle of the bottom row with leds.
+* Horizontal #: The number of leds you have horizontally on the top and bottom. This excludes any corner leds. If you have less leds on the bottom then take note of the bottom gap setting.
+* Vertical #: The number of leds you have vertically on the sides. This excludes any corner leds.
+* bottom gap #: The number of leds missing in the bottom row. The amount of leds you specify here are taken from the middle of the bottom row with leds.
 * 1st LED offset: This specifies where you start counting the leds. The offset is an offset from the led on the top left.
 
 Settings to specify the integration area of the leds:
