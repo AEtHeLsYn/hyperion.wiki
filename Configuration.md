@@ -125,6 +125,13 @@ The following part shows an example of a configuration similar to the ones creat
         }
     ],
 
+    /// The black border configuration, contains the following items: 
+    ///  * enable : true if the detector should be activated
+    "blackborderdetector" :
+    {
+        "enable" : true
+    },
+
     /// The boot-sequence configuration, contains the following items:
     ///  * type        : The type of the boot-sequence ('rainbow', 'knightrider', 'none')
     ///  * duration_ms : The length of the boot-sequence [ms]
