@@ -49,19 +49,19 @@ The following part shows an example of a configuration similar to the ones creat
         "bgr-output" : false
     },
 
-    /// Color manipulation configuration used to tune the output colors to specific surroundings.
-    /// Contains the following fields:
-    ///  * 'hsv' : The manipulation in the Hue-Saturation-Value color domain with the following
-    ///            tuning parameters:
-    ///            - 'saturationGain' The gain adjustement of the saturation
-    ///            - 'valueGain'      The gain adjustement of the value
-    ///  * 'red'/'green'/'blue' : The manipulation in the Red-Green-Blue color domain with the
-    ///                           following tuning parameters for each channel:
-    ///            - 'threshold'  The minimum required input value for the channel to be on (else
-    ///              zero)
-    ///            - 'gamma'      The gamma-curve correction factor
-    ///            - 'blacklevel' The lowest possible value (when the channel is black)
-    ///            - 'whitelevel' The highest possible value (when the channel is white)
+    /// Color manipulation configuration used to tune the output colors to specific surroundings. Contains the following fields:
+    ///  * 'hsv' : The manipulation in the Hue-Saturation-Value color domain with the following tuning parameters:
+    ///            - 'saturationGain'  The gain adjustement of the saturation
+    ///            - 'valueGain'       The gain adjustement of the value
+    ///  * 'red'/'green'/'blue' : The manipulation in the Red-Green-Blue color domain with the following tuning parameters for each channel:
+    ///            - 'threshold'       The minimum required input value for the channel to be on (else zero)
+    ///            - 'gamma'           The gamma-curve correction factor
+    ///            - 'blacklevel'      The lowest possible value (when the channel is black)
+    ///            - 'whitelevel'      The highest possible value (when the channel is white)
+    ///  * 'smoothing' : Smoothing of the colors in the time-domain with the following tuning parameters:
+    ///            - 'type'            The type of smoothing algorithm ('linear' or 'none')
+    ///            - 'time_ms'         The time constant for smoothing algorithm in milliseconds
+    ///            - 'updateFrequency' The update frequency of the leds in Hz
     "color" :
     {
         "hsv" : {
@@ -88,6 +88,12 @@ The following part shows an example of a configuration similar to the ones creat
             "gamma"      : 2.0,
             "blacklevel" : 0.0,
             "whitelevel" : 1.0
+        },
+        "smoothing" :
+        {
+            "type"            : "linear",
+            "time_ms"         : 200,
+            "updateFrequency" : 20.0000
         }
     },
 
