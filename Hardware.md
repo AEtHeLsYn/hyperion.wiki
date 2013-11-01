@@ -4,6 +4,7 @@ The leds are connected to the SPI interface of the Raspberry Pi. The diagram bel
 
 <h4>Buffering the data lines?</h4>
 Most people connect their led string directly to the GPIO of the Raspberry Pi. This appears to be working for (almost?) all people. According to the [datasheet of the WS2801](http://www.adafruit.com/datasheets/WS2801.pdf) the data lines require 0.8*Vdd=4V for an input voltage to be considered as a high bit. This means that the 3.3V output of the GPIO is below the specs. Therefore, we decided to insert a line buffer between the GPIO and the led string based on a simple 74HCT series IC (using cascaded NAND (74HCT00), OR (74HCT32), or AND (74HCT08) ports). Note that it is important to use a chip from the HCT version as these are compatible with the 3.3V inputs of the Pi. A similar solution providing the same kind of buffering can be obtained from [HackerspaceShop.com](http://www.hackerspaceshop.com/raspberrypi-ws2801.html) and probably also from other shops. Below is a picture of the schematic and pcb layout we created and some photos of the result.
+
 ![GPIO adapter schematic](adapter-schematic.png)
 ![GPIO adapter PCB](adapter-pcb.png)
 ![GPIO adapter](gpio-adapter-1.jpg)
