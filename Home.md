@@ -1,7 +1,7 @@
 [Introduction](wiki#introduction)  
 [Command line utility](wiki/command-line-utility)  
 [Android remote](wiki/android-remote)  
-[XBMC addon (not for RPi)](wiki/XBMC-addon-(not-for-RPi)  
+[XBMC addon (not for RPi)](wiki/XBMC-addon-(not-for-RPi))  
 [Hardware](wiki/hardware)  
 [Installation](wiki/installation)  
 [Configuration](wiki/configuration)  
