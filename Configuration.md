@@ -32,7 +32,7 @@ The following part shows an example of a configuration similar to the ones creat
 {
     /// Device configuration contains the following fields:
     /// * 'name'       : The user friendly name of the device (only used for display purposes)
-    /// * 'type'       : The type of the device or leds (known types for now are 'ws2801', 'test' and
+    /// * 'type'       : The type of the device or leds (known types for now are 'ws2801', 'ldp6803', 'test' and
     ///                  'none')
     /// * 'output'     : The output specification depends on selected device
     ///                  - 'ws2801' this is the device (eg '/dev/spidev0.0')
