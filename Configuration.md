@@ -39,14 +39,14 @@ The following part shows an example of a configuration similar to the ones creat
     ///                  - 'test' this is the file used to write test output (eg
     ///                    '/home/pi/hyperion.out')
     /// * 'rate'       : The baudrate of the output to the device (only applicable for 'ws2801')
-    /// * 'bgr-output' : Use BGR output instead of RGB (reverse red and blue).
+    /// * 'colorOrder' : The order of the color bytes ('rgb', 'rbg', 'bgr', etc.).
     "device" :
     {
         "name"       : "MyPi",
         "type"       : "ws2801",
         "output"     : "/dev/spidev0.0",
         "rate"       : 1000000,
-        "bgr-output" : false
+        "colorOrder" : "rgb"
     },
 
     /// Color manipulation configuration used to tune the output colors to specific surroundings. Contains the following fields:
