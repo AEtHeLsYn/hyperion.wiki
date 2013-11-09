@@ -9,7 +9,7 @@ Application components can be disabled by completely removing their configuratio
 
 [HyperCon.jar](https://raw.github.com/tvdzwan/hyperion/master/deploy/HyperCon.jar)
 
-![Main screen](hypercon_mainscreen_01.png)
+![Main screen](hypercon_mainscreen_01.jpg)
 
 Settings to specify the led layout:
 * Direction: the direction in which the led are layout.
