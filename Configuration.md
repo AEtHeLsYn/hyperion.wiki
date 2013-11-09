@@ -5,6 +5,7 @@ Hyperion comes with a tool, _HyperCon_, for easy building of configuration files
 
 The tool simplifies the process of defining a correct basic configuration file. Fine tuning of device and setup specific configuration may be completed by 'hand', but this is not necessary as the tool remembers the last used settings. The configuration can therefor be easily tuned and re-generated without the need to redefine the entire configuration.
 On the left-side of the application-window the configuration of the led's around the TV can be configured. On the right-side an example is rendered of the TV setup. The image used can be selected by clicking on the TV with the right-mouse button.
+Application components can be disabled by completely removing their configuration block or by commenting them entirely.
 
 [HyperCon.jar](https://raw.github.com/tvdzwan/hyperion/master/deploy/HyperCon.jar)
 
