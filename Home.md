@@ -23,6 +23,8 @@ Hyperion is an opensource 'AmbiLight' implementation controlled using the RaspBe
 * Boblight server interface to enable the use of clients written for Boblight.
 * Generic software architecture to support new devices and new algorithms easily.
 
+Raspbmc forum topic: http://forum.stmlabs.com/showthread.php?tid=11053
+
 <h6>Led devices</h6>
 At this moment only a led string based on the WS2801, LDP6803, and Sedu are supported. Other similar devices may be added, but we are unable to test those and therefore we need help with this. If you want support for an additional device pleas let us know and maybe we can add the new device with your testing (or even coding) help.
 
