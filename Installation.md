@@ -2,6 +2,7 @@
 Hyperion make use of some external libraries.
 * The [QT libraries](http://qt-project.org) are used as a basis for the application.
 * The [protocol buffer](http://code.google.com/p/protobuf) libraries are required for the proto server.
+* The libusb libraries are needed for certain devices.
 * Default set of CA-certificates to allow download from github.
 
 All of these can be installed using the following command:
