@@ -7,7 +7,7 @@ Hyperion make use of some external libraries.
 All of these can be installed using the following command:
 ```
 sudo apt-get update
-sudo apt-get install libqtcore4 libqtgui4 libqt4-network libprotobuf7 ca-certificates
+sudo apt-get install libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf7 ca-certificates
 ```
 
 In almost all cases is it important, before running the install, to make sure 'boblight' is disabled. Hyperion and boblight most likely use the same device which leads to a conflict if both are on. Boblight can be disabled in the Raspbmc settings menu. 
