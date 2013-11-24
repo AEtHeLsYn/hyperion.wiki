@@ -10,11 +10,26 @@ All of these can be installed using the following command:
 sudo apt-get update
 sudo apt-get install libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf7 ca-certificates
 ```
+_Note: On XBian I got an error complaining about locale stuff. After running 'sudo dpkg-reconfigure locales' I still got the error, but at least the installation of packages continued. :-S_
 
 In almost all cases is it important, before running the install, to make sure 'boblight' is disabled. Hyperion and boblight most likely use the same device which leads to a conflict if both are on. Boblight can be disabled in the Raspbmc settings menu. 
 To temporarily disable boblight run (boblight will restart on reboot):
 ```
-sudo initctl stop boblight
+sudo /sbin/initctl stop boblight
+```
+
+<h4>Enable spi on XBian</h4>
+This step is not necessary for Raspbmc which has the spidev enabled by default. On XBian however, Spidev needs to be enabled if you have your leds attached to SPI. If you don't need SPI to work, you can leave this step and remove the modprobe line from /etc/init/hyperion.conf later on.
+
+Remove the spidev from the blacklist by placing a '#' in front of the spi module entry:
+```Shell
+xbian@xbian ~ $ sudo nano /etc/modprobe.d/raspi-blacklist.conf
+xbian@xbian ~ $ cat /etc/modprobe.d/raspi-blacklist.conf
+# blacklist spi and i2c by default (many users don't need them)
+
+#blacklist spi-bcm2708
+blacklist i2c-bcm2708
+xbian@xbian ~ $ 
 ```
 
 <h4>Deployment</h4>
@@ -41,6 +56,6 @@ hyperion-remote --priority 50 --color red --duration 5000
 <h4>Disable Hyperion</h4>
 The script in /etc/init will start Hyperion on each boot. If you want to disable Hyperion or switch back to Boblight simply stop Hyperion and delete this script:
 ```
-sudo initctl stop hyperion
+sudo /sbin/initctl stop hyperion
 rm /etc/init/hyperion.conf
 ```
