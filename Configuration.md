@@ -38,7 +38,7 @@ The following part shows an example of a configuration similar to the ones creat
         /// Device configuration contains the following fields:
         /// * 'name' : The user friendly name of the device (only used for display purposes)
         /// * 'type' : The type of the device or leds (known types for now are 'ws2801', 'lpd6803', 'sedu',
-        /// 'adalight', 'test' and 'none')
+        /// 'adalight', 'lightpack', 'test' and 'none')
         /// * 'output' : The output specification depends on selected device. This can for example be the
         /// device specifier or the output file name
         /// * 'rate' : The baudrate of the output to the device
