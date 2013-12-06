@@ -64,7 +64,7 @@ increment %= hyperion.ledCount
 if reverse:
         increment = -increment
 ```
-Now we have all information and we can start the run loop. It is important to stop when Hyperion asks the effect to quit and therefor we call the _abort_ function. It is also important to sleep in each iteration, otherwise the CPU will spend all of its processing power on executing the effect.
+Now we have all information and we can start the run loop. It is important to stop when Hyperion asks the effect to quit and therefor we call the _abort_ function. It is also important to sleep in each iteration, otherwise the CPU will spend all of its processing power on executing the effect. For this effect we set the new colors and prepare new colors by moving some data from the back to the start of the bytearray.
 ```python
 # Start the write data loop
 while not hyperion.abort():
@@ -72,4 +72,4 @@ while not hyperion.abort():
         ledData = ledData[-increment:] + ledData[:-increment]
         time.sleep(sleepTime)
 ```
-And this is already the entire script!
+And this is already the entire script. Check out the other effects for more inspiration.
