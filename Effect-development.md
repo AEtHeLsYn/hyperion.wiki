@@ -1,6 +1,24 @@
-This page describes the necessary information needed to develop additional effects for the Hyperion server. The API exposed by Hyperion is described and and example effect is discussed.
+This page describes the necessary information needed to develop additional effects for the Hyperion server. Each effect script is defined in the configuration file using a unique name and a set of arguments. The Hyperion server exposes a module _hyperion_ to the embedded Python effect script. The API of the module will be described and and example effect is discussed.
 
-<h4>API</h4>
+<h4>Module hyperion</h4>
+<h6>Variables</h6>
+**args**  
+Dictionary containing the arguments of the script (equivalent of the Json structure in the configration file)
+
+**ledCount**  
+The number of leds which are controlled by Hyperion
+
+<h6>Functions</h6>
+**abort**()  
+Returns True if Hyperion requests the effect to stop execution and return.
+
+**setColor**(_red_, _green_, _blue_)  
+Set the color of all leds to the color specified by the arguments. The provided value should be an integer between 0 and 255
+
+**setColor**(_colorData_)  
+Set the color of the leds to the colors specified by the data array. _colorData_ should be a bytearray with a length of 3 * _ledCount_ bytes: RGBRGBRGB...RGB
+
+**setImage**(_width_, _height_, _colorData_)
 
 <h4>Example</h4>
 ```python
