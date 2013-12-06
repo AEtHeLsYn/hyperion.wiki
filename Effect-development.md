@@ -1,4 +1,9 @@
-```Python
+This page describes the necessary information needed to develop additional effects for the Hyperion server. The API exposed by Hyperion is described and and example effect is discussed.
+
+<h4>API</h4>
+
+<h4>Example</h4>
+```python
 import hyperion
 import time
 import colorsys
