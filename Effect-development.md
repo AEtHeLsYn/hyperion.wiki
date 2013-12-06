@@ -28,7 +28,7 @@ import hyperion
 import time
 import colorsys
 ```
-hyperion contains the exposed Hyperion interface, time is required for the necessary sleep function, and colorsys provides a function to convert HSV colors to RGB. Next step is to get the the script arguments from the args variable and add default values for unset items. To avoid problems when arguments are set to a value which is outside the required range, the arguments are corrected:
+The module hyperion contains the exposed Hyperion interface, time is required for the necessary sleep function, and colorsys provides a function to convert HSV colors to RGB. Next step is to get the the script arguments from the args variable and add default values for unset items. To avoid problems when arguments are set to a value which is outside the required range, the arguments are corrected.
 ```python
 # Get the parameters
 rotationTime = hyperion.args.get('rotation-time', 3.0)
@@ -40,14 +40,18 @@ reverse = hyperion.args.get('reverse', False)
 rotationTime = max(0.1, rotationTime)
 brightness = max(0.0, min(brightness, 1.0))
 saturation = max(0.0, min(saturation, 1.0))
-
+```
+For this effect we build an array which is rotated arouns all leds in a specified time. Now it is time to initialize the bytearray with color data.
+```python
 # Initialize the led data
 ledData = bytearray()
 for i in range(hyperion.ledCount):
         hue = float(i)/hyperion.ledCount
         rgb = colorsys.hsv_to_rgb(hue, saturation, brightness)
         ledData += bytearray((int(255*rgb[0]), int(255*rgb[1]), int(255*rgb[2])))
-
+```
+We want the calculated led data to make a full rotation in the specifed time. Therefor, the required sleep time is calculated. We make this full rotation in _ledCount_ steps. When the update rate of the leds is too high (we don't want to overload the system when running an effect), we take bigger steps.
+```python
 # Calculate the sleep time and rotation increment
 increment = 3
 sleepTime = rotationTime / hyperion.ledCount
@@ -59,10 +63,13 @@ increment %= hyperion.ledCount
 # Switch direction if needed
 if reverse:
         increment = -increment
-
+```
+Now we have all information and we can start the run loop. It is important to stop when Hyperion asks the effect to quit and therefor we call the _abort_ function. It is also important to sleep in each iteration, otherwise the CPU will spend all of its processing power on executing the effect.
+```python
 # Start the write data loop
 while not hyperion.abort():
         hyperion.setColor(ledData)
         ledData = ledData[-increment:] + ledData[:-increment]
         time.sleep(sleepTime)
 ```
+And this is already the entire script!
