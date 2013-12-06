@@ -18,7 +18,8 @@ Set the color of all leds to the color specified by the arguments. The provided 
 **setColor**(_colorData_)  
 Set the color of the leds to the colors specified by the data array. _colorData_ should be a bytearray with a length of 3 * _ledCount_ bytes: RGBRGBRGB...RGB
 
-**setImage**(_width_, _height_, _colorData_)
+**setImage**(_width_, _height_, _colorData_)  
+Set the color of the leds according an image. The size of the image is specified by _width_ and _height_ and _colorData_ is a bytearray containing the color data. The array should be 3 * _width_ * _height_ bytes long. Image data is stored row-wise and starts on the top left of the image.
 
 <h4>Example</h4>
 ```python
