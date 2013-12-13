@@ -21,6 +21,21 @@ Set the color of the leds to the colors specified by the data array. _colorData_
 **setImage**(_width_, _height_, _colorData_)  
 Set the color of the leds according an image. The size of the image is specified by _width_ and _height_ and _colorData_ is a bytearray containing the color data. The array should be 3 * _width_ * _height_ bytes long. Image data is stored row-wise and starts on the top left of the image.
 
+<h4>Effect deployment</h4>
+Effects are deployed by placing them in the effect folder together with one or more effect configuration files. Each effect configuration file defines a single effect (name, script, and arguments). Below is a example of such effect configuration file:
+```
+{
+    "name" : "Rainbow swirl fast",
+    "script" : "rainbow-swirl.py",
+    "args" :
+    {
+        "rotation-time" : 3.0,
+        "brightness" : 1.0,
+        "reverse" : false
+    }
+}
+```
+
 <h4>Color swirl example</h4>
 This section discusses a simple effect, the rainbow switl, as an example. First we need to import any required modules.
 ```python
