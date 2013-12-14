@@ -23,19 +23,25 @@ The Json interface provided by the server is a simple text base interface where 
 
 <h4>Usage</h4>
 ```Shell
+Simple application to send a command to hyperion using the Json interface
+Build time: Dec  9 2013 19:51:54
+
 Usage: hyperion-remote [OPTIONS]
 
 Parameters:
     -a, --address <arg>       Set the address of the hyperion server [default: localhost:19444]
     -p, --priority <arg>      Use to the provided priority channel (the lower the number, the higher the priority) [default: 100]
     -d, --duration <arg>      Specify how long the leds should be switched on in millseconds [default: infinity]
-    -c, --color <arg>         Set all leds to a constant color (either RRGGBB hex value or a color name)
+    -c, --color <arg>         Set all leds to a constant color (either RRGGBB hex value or a color name. The color may be repeated multiple time like: RRGGBBRRGGBB)
     -i, --image <arg>         Set the leds to the colors according to the given image file
+    -e, --effect <arg>        Enable the effect with the given name
+        --effectArgs <arg>    Arguments to use in combination with the specified effect. Should be a Json object string.
     -l, --list                List server info
     -x, --clear               Clear data for the priority channel provided by the -p option
         --clearall            Clear data for all active priority channels
+    -q, --qualifier <arg>     Identifier(qualifier) of the transform to set
     -s, --saturation <arg>    Set the HSV saturation gain of the leds
-    -v, --value      <arg>    Set the HSV value gain of the leds
+    -v, --value <arg>         Set the HSV value gain of the leds
     -g, --gamma <arg>         Set the gamma of the leds (requires 3 space seperated values)
     -t, --threshold <arg>     Set the threshold of the leds (requires 3 space seperated values between 0.0 and 1.0)
     -b, --blacklevel <arg>    Set the blacklevel of the leds (requires 3 space seperated values which are normally between 0.0 and 1.0)
