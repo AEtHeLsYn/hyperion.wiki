@@ -21,6 +21,7 @@ Hyperion is an opensource 'AmbiLight' implementation controlled using the RaspBe
 * Android remote control to set a static color.
 * XBMC-checker which checks the playing status of XBMC and decides whether or not to capture the screen.
 * Black border detector.
+* A scriptable effect engine.
 * Boblight server interface to enable the use of clients written for Boblight.
 * Generic software architecture to support new devices and new algorithms easily.
 
