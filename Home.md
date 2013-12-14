@@ -7,7 +7,7 @@
 [Hardware](wiki/hardware)  
 [Installation](wiki/installation)  
 [Configuration](wiki/configuration)  
-[Effect development(wiki/effect-development)  
+[Effect development](wiki/effect-development)  
 [Software architecture](wiki/software-architecture)  
 [License](wiki/license)
 
