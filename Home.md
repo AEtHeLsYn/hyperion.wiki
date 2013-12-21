@@ -19,7 +19,7 @@ Hyperion is an opensource 'AmbiLight' implementation controlled using the RaspBe
 * Priority channels are not coupled to a specific led data provider which means that a provider can post led data and leave without the need to maintain a connection to Hyperion. This is ideal for a remote application (like our Android app).
 * HyperCon. A tool which helps generate a Hyperion configuration file. The tool will also remember your settings from the previous run.
 * Android remote control to set a static color.
-* XBMC-checker which checks the playing status of XBMC and decides whether or not to capture the screen.
+* XBMC-checker which checks the playing and screensaver status of XBMC and decides whether or not to capture the screen. The checker also detects whether XBMC is playing 3D video content.
 * Black border detector.
 * A scriptable effect engine.
 * Boblight server interface to enable the use of clients written for Boblight.
