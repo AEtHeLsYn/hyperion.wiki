@@ -233,7 +233,9 @@ The following part shows an example of a configuration similar to the ones creat
 		"grabVideo" : true,
 		"grabPictures" : true,
 		"grabAudio" : true,
-		"grabMenu" : false
+		"grabMenu" : false,
+                "grabScreensaver" : true,
+                "enable3DDetection" : true
 	},
 
 	/// The configuration of the Json server which enables the json remote interface
