@@ -16,6 +16,8 @@ Because the TX is high (3.3V) when idle and The data line must be low to latch t
 <h5>Bit encoding scheme</h5>
 For the encoding 2 input-bits are mapped onto a single output byte (10 output-bits in the UART). This gives 5 output-bits to generate the required high-low ratio of 1 input-bit. The total length of the input-bit is 1250ns, which makes the length of a single output bit 250ns. This requires a baudrate of 4MHz.
 Keep in mind that we inverted the output signal, which means the digital bits need to be inverted again. Another issue to keep in mind is that the UART uses a 'least significant bit first' encoding. This is the reverse of what is used by standard processors. 
+![Example RS232 bit encoding](UartDataBits.png)
+
 The result is the following encoding table to translate two input-bits to 10 output bits (stop and start bits never change):
 <table>
 <tr><th>inputoutput(bin)</th><th>inv.output. </th><th>rev.bit order</th><th>output (hex)</th></tr>
