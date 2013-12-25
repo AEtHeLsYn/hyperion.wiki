@@ -16,6 +16,7 @@ Because the TX is high (3.3V) when idle and The data line must be low to latch t
 
 <h5>Bit encoding scheme</h5>
 For the encoding 2 input-bits are mapped onto a single output byte (10 output-bits in the UART). This gives 5 output-bits to generate the required high-low ratio of 1 input-bit. The total length of the input-bit is 1250ns, which makes the length of a single output bit 250ns. This requires a baudrate of 4MHz.
+
 Keep in mind that we inverted the output signal, which means the digital bits need to be inverted again. Another issue to keep in mind is that the UART uses a 'least significant bit first' encoding. This is the reverse of what is used by standard processors. 
 ![Example RS232 bit encoding](UartDataBits.png)
 
@@ -27,3 +28,14 @@ The result is the following encoding table to translate two input-bits to 10 out
 <tr><td>10</td><td>1 1100 1100 0</td><td>1 0011 0011 0</td><td>1 1100 1100 0</td><td>0xCC</td></tr>
 <tr><td>11</td><td>1 1100 1110 0</td><td>1 0011 0001 0</td><td>1 1000 1100 0</td><td>0x8C</td></tr>
 </table>
+
+<h5>Usage of mini UART on RASPBMC</h5>
+Default the mini UART is mapped to '/dev/ttyAMA0' which is again set as a debug console. You can connect the mini UART to another PC's serial port and open a terminal session over it. This can be used for debugging your system if all other connection fail. For the WS2812b to work with the mini UART, this debug console should be disabled. This is done by deleting or moving the file '/etc/init/ttyAMA0.conf'.
+A second thing to be configured is the base baudrate of the UART clock. This base rate defines the maximum possible baudrate and is at a factor 16 higher then the maximum possible baudrate. This base baudrate can be configured by adding the following line to '/boot/config.txt':
+```
+init_uart_clock=128000000
+```
+Note that this is actually 32 times the required baudrate of 4MHz. This is because originally we wanted to implement a 10bits encoding scheme instead of a 5bits encoding. There are specifications for the WS2811 and WS2812 that do not translate to a 5bit encoding scheme. 
+
+The 10bits encoding would require a baudrate of 8MHz. However linux by default has a maximum of 4MHz defined in its kernel. To use a higher baudrate a custom configuration is required which we did not get working for the moment. However it should be possible and if we succeed we would like to use the same encoding for all WS2811 based devices.
+ 
