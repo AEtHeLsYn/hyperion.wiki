@@ -18,7 +18,7 @@ For the encoding 2 input-bits are mapped onto a single output byte (10 output-bi
 Keep in mind that we inverted the output signal, which means the digital bits need to be inverted again. Another issue to keep in mind is that the UART uses a 'least significant bit first' encoding. This is the reverse of what is used by standard processors. 
 The result is the following encoding table to translate two input-bits to 10 output bits (stop and start bits never change):
 <table>
-<tr><th>inputoutput(bin)</th><th>inv.output. </th><th>rev.bit order</th><th>output (hex)</th></tr>
+<tr><th>input</th><th>output(bin)</th><th>inv.output. </th><th>rev.bit order</th><th>output (hex)</th></tr>
 <tr><td>00</td><td>1 1000 1100 0</td><td>1 0111 0011 0</td><td>1 1100 1110 0</td><td>0xCE</td></tr>
 <tr><td>01</td><td>1 1000 1110 0</td><td>1 0111 0001 0</td><td>1 1000 1110 0</td><td>0x8E</td></tr>
 <tr><td>10</td><td>1 1100 1100 0</td><td>1 0011 0011 0</td><td>1 1100 1100 0</td><td>0xCC</td></tr>
