@@ -2,8 +2,11 @@ A remote control for Android is available from the Google Play store. This remot
 
 <h4>Screenshots</h4>
 
-![Main screen](android_mainscreen.png)
-![Settings screen](android_settings.png)
+![Color wheel](phone_colorwheel.png)
+![Color transforms](phone_transforms.png)
+![Effects](phone_effects.png)
+![Drawer menu](phone_drawer.png)
+![Settings screen](phone_settings.png)
 
 <h4>Google play</h4>
 
