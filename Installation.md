@@ -1,3 +1,5 @@
+For installation on a RPi running OpenELEC see [here](wiki/Installation-on-RPi-with-OpenELEC).
+
 <h4>Prerequisites</h4>
 Hyperion make use of some external libraries.
 * The [QT libraries](http://qt-project.org) are used as a basis for the application.
