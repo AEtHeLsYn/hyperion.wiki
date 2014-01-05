@@ -1,2 +1,18 @@
 Installation on the RPI running OpenELEC is a bit difficult due to the dependencies required by Hyperion. In order to make installation possible, the missing dependencies have been taken from a RPi running Raspbmc. Although things seem to be working for now, updates of the OpenELEC system may break the installation in the future.
 
+<h4>Deployment</h4>
+The installation of hyperion consists of several steps:
+
+1. installation of the hyperiond and hyperion-remote (default installed to '/storage/hyperion/bin').
+2. configuration file for the hyperion daemon (default file '/storage/.config/hyperion.config.json').
+3. add hyperiond as a startup service (Startup line is added to '/storage/.config/autostart.sh').
+
+All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
+```
+curl --get https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
+sh ./install_hyperion.sh
+```
+
+Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information. When you create a configuration file for your setup **be sure to update the path to the effects to /storage/hyperion/effects** as this path defaults to a the normal installation location on other platforms.
+
+After updating the config file, restart the RPi to enable Hyperion.
