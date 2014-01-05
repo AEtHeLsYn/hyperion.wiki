@@ -13,6 +13,6 @@ curl --get https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.s
 sh ./install_hyperion.sh
 ```
 
-Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information. When you create a configuration file for your setup **be sure to update the path to the effects to __/storage/hyperion/effects__** as this path defaults to a the normal installation location on other platforms.
+Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information. When you create a configuration file for your setup **be sure to update the path to the effects to '/storage/hyperion/effects'** as this path defaults to a the normal installation location on other platforms.
 
 After updating the config file, restart the RPi to enable Hyperion.
