@@ -1,4 +1,4 @@
-For installation on a RPi running OpenELEC see [here](wiki/Installation-on-RPi-with-OpenELEC).
+For installation on a RPi running OpenELEC see [here](Installation-on-RPi-with-OpenELEC).
 
 <h4>Prerequisites</h4>
 Hyperion make use of some external libraries.
