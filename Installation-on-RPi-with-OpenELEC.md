@@ -16,3 +16,6 @@ sh ./install_hyperion.sh
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information. When you create a configuration file for your setup **be sure to update the path to the effects to '/storage/hyperion/effects'** as this path defaults to the normal installation location on other platforms.
 
 After updating the config file, restart the RPi to enable Hyperion.
+
+<h4>Usage</h4>
+Using Hyperion is is the same as on other distributions with a small but important exception. The Hyperion executables can not be used directly, because they are not available on the path. Instead two scripts are available (/storage/hyperion/bin/hyperiond.sh and /storage/hyperion/bin/hyperion-remote.sh) which set the the path of the dependencies prior to execution.
