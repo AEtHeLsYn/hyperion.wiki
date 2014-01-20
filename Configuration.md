@@ -184,11 +184,13 @@ The following part shows an example of a configuration similar to the ones creat
 		}
 	],
 
-	/// The black border configuration, contains the following items:
-	///  * enable : true if the detector should be activated
-	"blackborderdetector" :
+	/// The black border configuration, contains the following items: 
+	///  * enable    : true if the detector should be activated
+	///  * threshold : Value below which a pixel is regarded as black
+	"blackborderdetector" : 
 	{
-		"enable" : true
+		"enable" : true,
+		"threshold" : 0.01
 	},
 
 	/// The configuration of the effect engine, contains the following items:
