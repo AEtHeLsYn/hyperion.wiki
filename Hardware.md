@@ -28,15 +28,7 @@ AdaLight, Lightpack, Paintpack, and SEDU connect through the USB. There are diff
 
 <h4>UART</h4>
 **DISCLAIMER: THE CURRENT SOLUTION IS NOT YET STABLE AND CONTAINS NOTICABLE GLITCHES**
-
-The UART can be used to control the Ws2812b led strings. We 'missuse' the data Tx of the 'mini UART' for generating the required signal timing of the Ws2812b. For the full explanation of how we managed to control the leds using the UART please see [Ws2812b](Ws2812b).
-The diagram below  shows how the led string connects to the GPIO header. It is important to notice the inverter on the data line(yellow line). In this case the inverter is required and not semi-optional like the SPI buffer. The leds simply will not work if the line is not inverted. Again be sure to use a chip from the HCT family because these are compatible with the RPi's 3.3V output.
-![Connection WS2812b to Pi](hardware_ws2812b_connection.png)
-*original from [adafruit.com](http://learn.adafruit.com/light-painting-with-raspberry-pi/hardware)*
-
-NOTE that similar to the SPI connection we prefer a separate power supply.
-
-As said in the disclaimer the current implementation is not entirely stable. There are some noticable flashes. We expect that this is because the transmit buffer of the uart is only 8 bytes. At the high baudrates used this could easily (and seems to) generate an underrun situation.
+The solution was found unstable and is therefor discussed on another page (see [Ws2812b](Ws2812b)).
 
 <h4>General Purpose IO</h4>
 The Raspberry Pi is equipped with several pins that serve as General Purpose IO. By switching them on and off very quickly a PWM (Pulse Width Modulation) can be created. By varying the ratio between the on and off time (aka Duty Cycle) the brightness of connected leds can be controlled. This does not however allow control of the color of the attached leds. To perform the PWM on the RPi Hyperion relies on Pi-Blaster (see [Pi-Blaster](http://marks-space.com/2013/09/23/software-pwm-on-a-raspberry-pi/)).
