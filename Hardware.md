@@ -3,9 +3,8 @@ Hyperion supports the following connections:
 
 - SPI: Used to directly connect Lightberry, LPD6803, LPD8806, and WS2801 strips.
 - USB: Used for AdaLight, Lightpack, Paintpack, and SEDU  
-- UART: Used to directly connect WS2812b
 - GPIO: Used to connect with Pi-Blaster 
-
+- [UART: Used to directly connect WS2812b (The setup turned out to be unstable)]
 
 <h4>Serial Peripheral Interface (SPI)</h4>
 If you have a Lightberry this should be easy. The led string comes with everything required to confortably connect your leds to your RPi (see [LightBerry](http://lightberry.eu)).  
