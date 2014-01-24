@@ -28,6 +28,7 @@ AdaLight, Lightpack, Paintpack, and SEDU connect through the USB. There are diff
 
 <h4>UART</h4>
 **DISCLAIMER: THE CURRENT SOLUTION IS NOT YET STABLE AND CONTAINS NOTICABLE GLITCHES**
+
 The solution was found unstable and is therefor discussed on another page (see [Ws2812b](Ws2812b)).
 
 <h4>General Purpose IO</h4>
