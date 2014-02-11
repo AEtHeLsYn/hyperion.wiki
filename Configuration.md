@@ -268,6 +268,6 @@ The following part shows an example of a configuration similar to the ones creat
 <h4>Replacing the default configuration</h4>
 After creating your own configuration file you can copy the new configuration file to the Pi and overwrite the default file:
 ```
-sudo cp my_config.json /opt/hyperion/config/hyperion.config.json
+sudo cp my_config.json /etc/hyperion.config.json
 initctl restart hyperion
 ```
