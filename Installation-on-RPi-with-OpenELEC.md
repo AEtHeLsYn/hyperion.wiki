@@ -23,7 +23,7 @@ Using Hyperion is is the same as on other distributions with a small but importa
 You can restart Hyperion with this commands:
 ```
 killall hyperiond
-/storage/hyperion/bin/hyperiond.sh -./hyperion.config.json
+/storage/hyperion/bin/hyperiond.sh /storage/.config/hyperion.config.json </dev/null >/dev/null 2>&1 &
 ```
 
 
