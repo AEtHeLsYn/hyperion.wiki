@@ -19,3 +19,11 @@ After updating the config file, restart the RPi to enable Hyperion.
 
 <h4>Usage</h4>
 Using Hyperion is is the same as on other distributions with a small but important exception. The Hyperion executables can not be used directly, because they are not available on the path. Instead two scripts are available (/storage/hyperion/bin/hyperiond.sh and /storage/hyperion/bin/hyperion-remote.sh) which set the the path of the dependencies prior to execution.
+
+
+<h4>Test installation</h4>
+Test the installation by checking if data can be send to Hyperion. For example try setting all leds to red for 5 seconds. You can also check if the effect path is correct:
+```
+/storage/hyperion/bin/hyperion-remote.sh --priority 50 --color red --duration 5000
+/storage/hyperion/bin/hyperion-remote.sh  --effect "Rainbow swirl fast" --duration 3000
+```
