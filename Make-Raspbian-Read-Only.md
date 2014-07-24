@@ -1,15 +1,14 @@
 # Overview
 Once you have Hyperion setup and properly configured, it is useful to make the file-system read only. This way you can abruptly shut off the raspberry pi without causing any harm to the SD Card's file-system.
-
 # Steps
 ### Disable Swap
-``dphys-swapfile swapoff
+```
+dphys-swapfile swapoff
 dphys-swapfile uninstall
-update-rc.d dphys-swapfile disable``
-
+update-rc.d dphys-swapfile disable
+```
 ### Install UnionFS
 `aptitude install unionfs-fuse`
-
 ### Create UnionFS Mount Script
 `nano /usr/local/bin/mount_unionfs`
 
@@ -50,12 +49,10 @@ mkdir /etc_rw
 mkdir /var /var_rw
 reboot
 ```
-
 Finished!
-
 # End
 
-Now you don't have to worry if your raspberry pi loses power suddenly all should be well :)
+Now you don't have to worry if your raspberry pi loses power suddenly, all should be well :)
 
 If for some reason you need to make changes you can remount the filesystem as read/write with this command:
 `mount -o remount,rw /`
