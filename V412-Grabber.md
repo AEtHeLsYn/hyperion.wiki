@@ -73,3 +73,5 @@ Driver info:
 ```
 -v4l2-ctl --all
 ```
+
+Be sure you remove any "framegrabber" section if you want to use the "grabber-v4l2" othewise you may encounter blinking leds.
