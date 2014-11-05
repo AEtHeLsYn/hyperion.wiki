@@ -40,6 +40,41 @@ Settings for transforming pure 'RGB' values to colors on the leds. It is possibl
 * red/green/blue: For each of the RGB color channels a transform is specified. The transform contains four configurable parameters: 'threshold', 'gamma', 'blacklevel', 'whitelevel'.
 
 
+####What the settings do
+For reference i created some Images and try to explain what the settings do to the image.
+You will always see the originalimage, then an image with the changes applied to all channels and then an image with the changes applied to only the green channel.
+
+If you increase the **hsv value gain**, the whole image gets brighter and vice versa. In this example the gain is increased:
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![hsv value increased](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/hsvsvaluegain.png)
+
+If you increase **the hsv saturation gain**, all colours get more intense:
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![hsv saturaion gain](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/hsvsaturaiongain.png)
+
+
+If you set a **threshold**, all color values that are below that value are set to black, like the shadows in the image.
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![threshold all channels](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/allchannel/threshold.png)
+![threshold green channel](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/greenchannel/threshold.png)
+
+
+**Gamma** only affect the the middle tones. Not the brightest and not the darkest. A higher gamma value will darken the middle tones. For reference see [this Wikipedia article](http://en.wikipedia.org/wiki/Gamma_correction). In the example, the sky is as bright as before and the shadows are almost as dark as before, only the middle tones are darker.
+The example image has a higher gamma value:
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![gamma all channels](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/allchannel/gamma.png)
+![gamma green channel](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/greenchannel/gamma.png)
+
+**Blacklevel** sets the lowest possible black value. So if it is increased, black values will appear grey, like the shadows in the image.
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![blacklevel all channels](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/allchannel/blacklevel.png)
+![blacklevel green channel](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/greenchannel/blacklevel.png)
+
+**Whitelevel** sets the highest possible white value. If it is decreased, white values appear grey, like the sky in the image.
+![original Image](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/orig.png)
+![whitelevel all channels](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/allchannel/whitelevel.png)
+![whitelevel green channel](https://raw.githubusercontent.com/Fabi1080/hyperion/master/wiki_Images/greenchannel/whitelevel.png)
+
 <h4>Example configuration file</h4>
 The following part shows an example of a configuration similar to the ones created by HyperCon. For convenience not all led's are included.
 ```javascript
