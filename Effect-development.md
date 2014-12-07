@@ -1,4 +1,6 @@
-This page describes the necessary information needed to develop additional effects for the Hyperion server. Each effect script is defined in the configuration file using a unique name and a set of arguments. The Hyperion server exposes a module _hyperion_ to the embedded Python effect script. The API of the module will be described and and example effect is discussed.
+This page describes the necessary information needed to develop additional effects for the Hyperion server. Each effect script is defined in the configuration file using a unique name and a set of arguments. The Hyperion server exposes a module _hyperion_ to the embedded Python effect script. The API of the module will be described and and example effect is discussed. 
+
+Also have a look at the [effects development kit](https://github.com/tvdzwan/hyperion/wiki/Effect-development-kit).
 
 <h4>Module hyperion</h4>
 <h6>Variables</h6>
