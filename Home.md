@@ -3,7 +3,7 @@
 [Introduction](wiki#introduction)  
 [Command line utility](wiki/command-line-utility)  
 [Android remote](wiki/android-remote)  
-[iOS remote](wiki/Hyperion-Remote-for-iOS)
+[iOS remote](wiki/Hyperion-Remote-for-iOS)  
 [Web app](wiki/web-app)  
 [XBMC addon (not for RPi)][addon_link]  
 [Hardware](wiki/hardware)  
