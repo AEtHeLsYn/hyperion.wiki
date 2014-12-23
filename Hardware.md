@@ -1,14 +1,14 @@
 There are numerous possibilities for connecting a string of LEDs to the Raspberry Pi. What the best connection is depends on type of hardware. 
 Hyperion supports the following connections:
 
-- SPI: Used to directly connect Lightberry, LPD6803, LPD8806, and WS2801 strips.
+- SPI: Used to directly connect Lightberry, LPD6803, LPD8806, APA102, and WS2801 strips.
 - USB: Used for AdaLight, Lightpack, Paintpack, and SEDU  
 - GPIO: Used to connect with Pi-Blaster 
 - [UART: Used to directly connect WS2812b (The setup turned out to be unstable)]
 
 <h4>Serial Peripheral Interface (SPI)</h4>
 If you have a Lightberry this should be easy. The led string comes with everything required to confortably connect your leds to your RPi (see [LightBerry](http://lightberry.eu)).  
-If you only have a string of LPD6803, LPD8806, or WS2801 leds the easiest way to connect and control them is via the SPI device. The diagram below  shows how the led string connects to the GPIO header. 
+If you only have a string of LPD6803, LPD8806, APA102 or WS2801 leds the easiest way to connect and control them is via the SPI device. The diagram below  shows how the led string connects to the GPIO header. 
 ![Connection WS2801 to Pi](hardware_ws2801_connection.png)
 *original from [adafruit.com](http://learn.adafruit.com/light-painting-with-raspberry-pi/hardware)*
 
