@@ -31,6 +31,20 @@ AdaLight, Lightpack, Paintpack, and SEDU connect through the USB. There are diff
 
 The solution was found unstable and is therefor discussed on another page (see [Ws2812b](Ws2812b)).
 
+<h4>UART Ws2812b</h4>
+In the newer versions you can use the special driver for Ws2812b to run compatible leds.
+The device-config should look like that:
+
+    "device" :
+	{
+		"name"       : "MyPi",
+		"type"       : "ws2812b",
+		"colorOrder" : "rgb"
+	},
+
+Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (100-300 Ohm) between the leds and the pi for less ringing.
+[More info](https://github.com/tvdzwan/hyperion/issues/6)
+
 <h4>General Purpose IO</h4>
 The Raspberry Pi is equipped with several pins that serve as General Purpose IO. By switching them on and off very quickly a PWM (Pulse Width Modulation) can be created. By varying the ratio between the on and off time (aka Duty Cycle) the brightness of connected leds can be controlled. This does not however allow control of the color of the attached leds. To perform the PWM on the RPi Hyperion relies on Pi-Blaster (see [Pi-Blaster](http://marks-space.com/2013/09/23/software-pwm-on-a-raspberry-pi/)).
 
