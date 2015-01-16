@@ -20,8 +20,8 @@ To temporarily disable boblight run (boblight will restart on reboot):
 sudo /sbin/initctl stop boblight
 ```
 
-<h4>Enable spi on XBian</h4>
-This step is not necessary for Raspbmc which has the spidev enabled by default. On XBian however, Spidev needs to be enabled if you have your leds attached to SPI. If you don't need SPI to work, you can leave this step and remove the modprobe line from /etc/init/hyperion.conf later on.
+<h4>Enable spi</h4>
+On some distribution, like XBian and Rapsbian, the spidev needs to be enabled if you have your leds attached to SPI. If you don't need SPI to work, you can leave this step and remove the modprobe line from /etc/init/hyperion.conf later on.
 
 Remove the spidev from the blacklist by placing a '#' in front of the spi module entry:
 ```Shell
