@@ -10,7 +10,7 @@ The device-config should look like that:
 
 Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (100-300 Ohm) between the leds and the pi for less ringing.
 
-All Rpi pin configurations, depending on your version: [Link](http://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/)
+All RPi pin configurations, depending on your version: [Link](http://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/)
 
 Pin Configuration of the RPi / RPi2 40 pin header with nice printout: [40 pin 'Hat'](http://www.raspberrypi-spy.co.uk/2014/07/raspberry-pi-b-gpio-header-details-and-pinout/).
 
