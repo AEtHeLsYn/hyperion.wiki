@@ -1,3 +1,5 @@
+This driver **only** works for the Raspberry Pi 1 (A and B model), the Raspberry Pi 2 will probably be supported later, other models are not supported yet!
+
 You can use the special driver for Ws2812b to run compatible leds.
 The device-config should look like that:
 
