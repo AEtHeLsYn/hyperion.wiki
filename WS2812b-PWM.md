@@ -1,5 +1,7 @@
 This driver **only** works for the Raspberry Pi 1 (A and B model), the Raspberry Pi 2 will probably be supported later, other models are not supported yet!
 
+# Configuration
+
 You can use the special driver for Ws2812b to run compatible leds.
 The device-config should look like that:
 
@@ -10,9 +12,17 @@ The device-config should look like that:
 		"colorOrder" : "rgb"
 	},
 
-Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (100-300 Ohm) between the leds and the pi for less ringing.
+# Hardware setup
+
+
+
+Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (R* in the graphic) (100-300 Ohm) between the leds and the pi for less ringing.
+
+# Known problems
 
 This driver uses the same hardware as the audio out of the RPi, they **can not** work at the same time since the share the same output data line!
+
+# More information
 
 All RPi pin configurations, depending on your version: [Link](http://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins/)
 
