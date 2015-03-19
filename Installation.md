@@ -3,14 +3,13 @@ For installation on a RPi running OpenELEC see [here](Installation-on-RPi-with-O
 <h4>Prerequisites</h4>
 Hyperion make use of some external libraries.
 * The [QT libraries](http://qt-project.org) are used as a basis for the application.
-* The [protocol buffer](http://code.google.com/p/protobuf) libraries are required for the proto server.
 * The libusb libraries are needed for certain devices.
 * Default set of CA-certificates to allow download from github.
 
 All of these can be installed using the following command:
 ```
 sudo apt-get update
-sudo apt-get install libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf7 ca-certificates
+sudo apt-get install libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 ca-certificates
 ```
 _Note: On XBian I got an error complaining about locale stuff. After running 'sudo dpkg-reconfigure locales' I still got the error, but at least the installation of packages continued. :-S_
 
