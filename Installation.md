@@ -46,6 +46,10 @@ All these steps are wrapped into a single installation script available from the
 wget -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
 sudo sh ./install_hyperion.sh
 ```
+If wget is not available or not working, you can us cUrl instead:
+```
+curl -L -O https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
+```
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information.
 
 <h4>Test installation</h4>
