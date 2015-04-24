@@ -3,6 +3,8 @@ This driver **only** works for the Raspberry Pi 1 (A and B model), the Raspberry
 ### Configuration
 
 You can use the special driver for Ws2812b to run compatible leds.
+Config Tool is available:
+[HyperCon](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon.jar)
 The device-config should look like that:
 
     "device" :
