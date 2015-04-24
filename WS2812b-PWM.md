@@ -13,7 +13,7 @@ The device-config should look like that:
 	},
 
 ### Hardware setup
-
+![Raspberry Pi 2 40 Pin Connection to ws2812b](https://cloud.githubusercontent.com/assets/129956/6201128/8d039fb0-b498-11e4-9500-7b68430a2784.png)
 ![WS2812B.png](WS2812B.png)
 
 Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (R* in the graphic) (100-300 Ohm) between the leds and the pi for less ringing.
