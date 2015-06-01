@@ -23,9 +23,9 @@ apt-get install psmisc
 
 
 # Make OSMC user boot hyperion instead of sudo/root user
-### Basic explaination:
-Now everytime we boot it automaticly boots as sudo/root user, we dont want that otherwise we cannot use our colourswitch and on/off button,
-button. This is cause the privilleges limitation on the default OSMC user when we let it open automaticly as sudo/root.
+#### Basic explaination:
+Hyperion installer doesnt handle OSMC correctly yet so this is a manual must if you want extra button on the remote to controll youre ambilight.
+Now everytime we boot it automaticly boots as sudo/root user, we dont want that otherwise we cannot use our colourswitch and on/off button button. This is cause the privilleges limitation on the default OSMC user when we let it open automaticly as sudo/root.
 
 ### So we remove the hyperion symoblic link at 
 /etc/init.d
