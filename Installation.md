@@ -1,4 +1,5 @@
 For installation on a RPi running OpenELEC see [here](Installation-on-RPi-with-OpenELEC).
+
 For installation on a RPi running OSMC see [here](Installation-on-OSMC-RC3).
 
 <h4>Prerequisites</h4>
