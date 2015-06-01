@@ -31,7 +31,7 @@ This should work, now if you want extra button continue reading.
 
 \
 
-# Exta buttons on remote to control lights/ change static colour
+# Exta buttons on remote to control lights / change static colour
 
 **Make OSMC user boot hyperion instead of sudo/root user**
 
