@@ -37,7 +37,7 @@ This should work, now if you want extra button continue reading.
 
 **Basic explaination:**
 
-Hyperion installer doesnt handle OSMC correctly yet so this is a manual must if you want extra button on the remote to controll youre ambilight.
+Hyperion installer doesnt handle OSMC correctly yet so this is a manual must if you want extra button on the remote to control youre ambilight.
 Now everytime we boot it automaticly boots as sudo/root user, we dont want that otherwise we cannot use our colourswitch and on/off button button. This is cause the privilleges limitation on the default OSMC user when we let it open automaticly as sudo/root.
 
 **Now we need killall for some scripts im using**
