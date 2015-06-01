@@ -31,11 +31,10 @@ This should work, now if you want extra button continue reading.
 
 \
 
-\
-
 # Exta buttons on remote to control lights/ change static colour
 
 **Make OSMC user boot hyperion instead of sudo/root user**
+
 **Basic explaination:**
 
 Hyperion installer doesnt handle OSMC correctly yet so this is a manual must if you want extra button on the remote to controll youre ambilight.
@@ -175,12 +174,11 @@ main()
 ```
 
 **Last we define the buttons in remote.xml**
-
+```
 <yellow>RunScript("/home/osmc/hyperion/colourswitch.py")</yellow>
-
 <blue>RunScript("/home/osmc/hyperion/switch.py")</blue>
-
 <red>RunScript("/home/osmc/hyperion/off.py")</red>
+```
 
 **And put remote.xml on /home/osmc/.kodi/userdata/keymaps**
 
