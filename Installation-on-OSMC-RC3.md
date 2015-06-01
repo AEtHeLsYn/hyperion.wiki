@@ -50,22 +50,22 @@ apt-get install psmisc
 /etc/init.d
 
 **Next we create hyperion.service file and put that in /etc/systemd/system (this wil open hyperion as OSMC user every boot) (below the content of hyperion.service)**
-
-> [Unit]
-> Description=Hyperion
->  
-> [Service]
-> Type=simple
-> User=osmc
-> Group=osmc
-> UMask=007
-> ExecStart=/opt/hyperion/bin/hyperiond /etc/hyperion.config.json
-> ExecReload=/bin/kill -HUP $MAINPID
-> Restart=on-failure
-> TimeoutStopSec=10
->  
-> [Install]
-> WantedBy=multi-user.target
+```
+[Unit]
+Description=Hyperion
+[Service]
+Type=simple
+User=osmc
+Group=osmc
+UMask=007
+ExecStart=/opt/hyperion/bin/hyperiond /etc/hyperion.config.json
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+TimeoutStopSec=10
+ 
+[Install]
+WantedBy=multi-user.target
+```
 
 **Then we need to start the service in ssh, once**
 
@@ -79,96 +79,100 @@ sudo systemctl enable hyperion
 
 **off.py (one button on my Harmony Remote to kill all lights in the house, including the Hyperion deamon)**
 
-> import subprocess
+```
+import subprocess
 
-> pid = subprocess.Popen('pidof hyperiond', shell=True, close_fds=True, stdout=subprocess.PIPE)
+pid = subprocess.Popen('pidof hyperiond', shell=True, close_fds=True, stdout=subprocess.PIPE)
 
-> try:
->     if pid.stdout.readlines():
->         subprocess.Popen('killall hyperiond', shell=True)
->     else:
->         subprocess.Popen('killall hyperiond', shell=True)
-> except Exception, e:
->     pass
+try:
+    if pid.stdout.readlines():
+        subprocess.Popen('killall hyperiond', shell=True)
+    else:
+        subprocess.Popen('killall hyperiond', shell=True)
+except Exception, e:
+    pass
+```
 
-**switch.py (to get different colours while pusing the same button over and over)**
+**switch.py (to turn ambilights on/off and off/on with single button**
+```
+import subprocess
 
-> '''
-> Created on Mar 27, 2015
+pid = subprocess.Popen('pidof hyperiond', shell=True, close_fds=True, stdout=subprocess.PIPE)
 
-> @author: lukas, nobcat
-> '''
+try:
+    if pid.stdout.readlines():
+        subprocess.Popen('killall hyperiond', shell=True)
+    else:
+        subprocess.Popen('/opt/hyperion/bin/hyperiond /etc/hyperion.config.json </dev/null >/dev/null 2>&1 &', shell=True)
+except Exception, e:
+    pass
+```
 
-> import json
-> import subprocess
+**colourswitch.py (to get different colours while pusing the same button over and over)**
 
-> colors = ['purple',
->           'blue',
->           'yellow',
->           ]
+```
+Created on Mar 27, 2015
 
-> defaultData = {"color":"purple",
->                "effect":"night rider"
->                }
+@author: lukas, nobcat
+'''
 
-> def read_current():
->     try:
->         with open('/home/osmc/hyperion/current.json', 'r') as f:
->             data = json.load(f)
->         f.close()
->         if data == '':
->             return defaultData
->         else:
->             return data
->     except (IOError, ValueError):
->         return defaultData
->     
-> def write_current(data):
->     try:
->         with open('/home/osmc/hyperion/current.json', 'w') as f:
->             json.dump(data, f)
->         f.close()
->     except IOError:
->         pass
->     
-> def parse_current_effect():
->     pass
+import json
+import subprocess
 
-> def set_current_effect():
->     pass
+colors = ['purple',
+          'blue',
+          'yellow',
+          ]
 
-> def set_color(color):
->     subprocess.Popen('/opt/hyperion/bin/hyperion-remote --priority 100 --color ' + color, shell=True)
+defaultData = {"color":"purple",
+               "effect":"night rider"
+               }
 
-> def main():
->     current_data = read_current()
->     for i,color in enumerate(colors):
->         if color == current_data['color']:
->             if i == len(colors) - 1:
->                 current_data['color'] = colors[0]
->                 break
->             else:
->                 current_data['color'] = colors[i + 1]
->                 break
->         
->     write_current(current_data)
->     set_color(current_data['color'])
->     
-> main()
+def read_current():
+    try:
+        with open('/home/osmc/hyperion/current.json', 'r') as f:
+            data = json.load(f)
+        f.close()
+        if data == '':
+            return defaultData
+        else:
+            return data
+    except (IOError, ValueError):
+        return defaultData
+    
+def write_current(data):
+    try:
+        with open('/home/osmc/hyperion/current.json', 'w') as f:
+            json.dump(data, f)
+        f.close()
+    except IOError:
+        pass
+    
+def parse_current_effect():
+    pass
 
-**switch.py (to switch from on/off off/on with same button**
+def set_current_effect():
+    pass
 
-> import subprocess
+def set_color(color):
+    subprocess.Popen('/opt/hyperion/bin/hyperion-remote --priority 100 --color ' + color, shell=True)
 
-> pid = subprocess.Popen('pidof hyperiond', shell=True, close_fds=True, stdout=subprocess.PIPE)
-
-> try:
->     if pid.stdout.readlines():
->         subprocess.Popen('killall hyperiond', shell=True)
->     else:
->         subprocess.Popen('/opt/hyperion/bin/hyperiond /etc/hyperion.config.json </dev/null >/dev/null 2>&1 &', shell=True)
-> except Exception, e:
->     pass
+def main():
+    current_data = read_current()
+    for i,color in enumerate(colors):
+        if color == current_data['color']:
+            if i == len(colors) - 1:
+                current_data['color'] = colors[0]
+                break
+            else:
+                current_data['color'] = colors[i + 1]
+                break
+        
+    write_current(current_data)
+    set_color(current_data['color'])
+    
+main()
+```
 
 **Last we define the buttons in remote.xml**
 
