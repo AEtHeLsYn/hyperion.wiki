@@ -14,7 +14,10 @@ date
 **Now install hyperion**
 
 sh ./install_hyperion.sh
-put hyperoin config file in /etc
+
+**Put hyperion.config.json in /etc**
+
+http://pastebin.com/D1RSLtzJ
 
 **Enable GPIO's:**
 
@@ -22,18 +25,27 @@ vi /boot/config.txt
 add the next line
 dtparam=spi=on
 
-**Now we need killall for some scripts im using**
+This should work, now if you want extra button continue reading.
 
-apt-get install psmisc
+\
 
+\
 
-### Make OSMC user boot hyperion instead of sudo/root user
+\
+
+# Exta buttons on remote to control lights/ change static colour
+
+**Make OSMC user boot hyperion instead of sudo/root user**
 **Basic explaination:**
 
 Hyperion installer doesnt handle OSMC correctly yet so this is a manual must if you want extra button on the remote to controll youre ambilight.
 Now everytime we boot it automaticly boots as sudo/root user, we dont want that otherwise we cannot use our colourswitch and on/off button button. This is cause the privilleges limitation on the default OSMC user when we let it open automaticly as sudo/root.
 
-**So we remove the hyperion symoblic link at**
+**Now we need killall for some scripts im using**
+
+apt-get install psmisc
+
+**We remove the hyperion symoblic link at**
 
 /etc/init.d
 
