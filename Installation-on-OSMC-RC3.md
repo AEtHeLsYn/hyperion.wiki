@@ -34,23 +34,20 @@ Open the hyperion.config.json document in the command line text editor:
 
 `sudo nano /etc/hyperion.config.json`
 
-If the file is empty, download this [file](http://pastebin.com/download.php?i=D1RSLtzJ), copy its contents with Ctrl-C (Cmd-C on Mac), and use Ctrl-V (Cmd-V on Mac) to paste them into the command line text editor opened above. Press Alt-V (Ctrl-V on Mac) to save the document and return to the command line.
+If the file is empty, download this [file](http://pastebin.com/download.php?i=D1RSLtzJ), copy its contents with Ctrl-C (Cmd-C on Mac), and use Ctrl-V (Cmd-V on Mac) to paste them into the command line text editor opened above. Press press Alt+O (Ctrl-O on Mac) to save, and Alt-X (Ctrl-X) to close, the document.
 
 **Enable GPIO's:**
 
 Enter this command:
 
-`vi /boot/config.txt`
+`sudo nano /boot/config.txt`
 
-Add this text to the end of the document, and press Alt+C to save and close the document.
+Add this text to the end of the document, and then press Alt+O (Ctrl-O on Mac) to save, and Alt-X (Ctrl-X) to close, the document.
 
 `dtparam=spi=on`
 
 Hyperion should now be installed! To manually control your light strip with a remote, follow the additional instructions below.
 
-\
-
-\
 
 # Exta buttons on remote to control lights / change static colour
 
