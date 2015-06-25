@@ -26,11 +26,15 @@ If the date is accurate, then run this to download Hyperion:
 
 **Install hyperion**
 
-`sh ./install_hyperion.sh`
+`sudo sh ./install_hyperion.sh`
 
-**Put hyperion.config.json in /etc**
+**Hyperion.config.json in /etc**
 
-http://pastebin.com/D1RSLtzJ
+Open the hyperion.config.json document in the command line text editor:
+
+`sudo nano /etc/hyperion.config.json`
+
+If the file is empty, download this [file](http://pastebin.com/download.php?i=D1RSLtzJ), copy its contents with Ctrl-C (Cmd-C on Mac), and use Ctrl-V (Cmd-V on Mac) to paste them into the command line text editor opened above. Press Alt-V (Ctrl-V on Mac) to save the document and return to the command line.
 
 **Enable GPIO's:**
 
