@@ -1,19 +1,32 @@
 # Install Hyperion on OSMC
-**First we need to install some packages**
+##Preparing your system##
+**Download OSMC updates**
 
-sudo apt-get update && apt-get upgrade && apt-get install git libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf9 ca-certificates
+`sudo apt-get update`
 
-**Download Hyperion:**
+**Install OSMC updates**
 
-wget -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
+`sudo apt-get upgrade`
 
-**This may fail when your systemtime is not correct! check time with:**
+**Install pre-requisite packages**
 
-date
+`sudo apt-get install git libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf9 ca-certificates`
 
-**Now install hyperion**
+##Installing Hyperion##
 
-sh ./install_hyperion.sh
+**Download Hyperion**
+
+_This may fail when your systemtime is not correct! Check the system time before downloading Hyperion by running this:_
+
+`date`
+
+If the date is accurate, then run this to download Hyperion:
+
+`wget -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh`
+
+**Install hyperion**
+
+`sh ./install_hyperion.sh`
 
 **Put hyperion.config.json in /etc**
 
@@ -21,11 +34,15 @@ http://pastebin.com/D1RSLtzJ
 
 **Enable GPIO's:**
 
-vi /boot/config.txt
-add the next line
-dtparam=spi=on
+Enter this command:
 
-This should work, now if you want extra button continue reading.
+`vi /boot/config.txt`
+
+Add this text to the end of the document, and press Alt+C to save and close the document.
+
+`dtparam=spi=on`
+
+Hyperion should now be installed! To manually control your light strip with a remote, follow the additional instructions below.
 
 \
 
