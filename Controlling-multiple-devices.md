@@ -6,7 +6,7 @@ Hyperion grabs its video frames from Kodi on a client server model which luckily
 
 First thing to do is setup Hyperion like you normally would. I in this case set it up to control my led strips on the back of my tv. 
 
-I created a standard configuration file using hypercon and put it in the default place /etc/hyperion.config.json now i started up hyperion and its controlling my leds like it should, all randy dandy..
+First thing to do is create a configuration file using hypercon and put it in the default place /etc/hyperion.config.json now start up hyperion and its controlling the leds like it should, all randy dandy..
 
 Now create a second configuration file for lets say your Philips hue lights and name it something like hyperion.config2.json. Upload this again in /etc making sure its not overwriting your first config file but has a different name. 
 
