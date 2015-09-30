@@ -60,6 +60,18 @@ Test the installation by checking if data can be send to Hyperion. For example t
 hyperion-remote --priority 50 --color red --duration 5000
 ```
 
+<h4>Restart Hyperion</h4>
+If you want to change the hyperion config for example you can use the following command. `restart` is also a valid option.
+```
+# Raspbian users
+sudo /usr/sbin/service hyperion stop
+sudo /usr/sbin/service hyperion start
+
+# Raspbmc users
+sudo /sbin/initctl stop hyperion
+sudo /sbin/initctl start hyperion
+```
+
 <h4>Disable Hyperion</h4>
 The script in /etc/init will start Hyperion on each boot. If you want to disable Hyperion or switch back to Boblight simply stop Hyperion and delete this script:
 ```
