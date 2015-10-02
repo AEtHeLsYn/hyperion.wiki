@@ -70,6 +70,9 @@ sudo /usr/sbin/service hyperion start
 # Raspbmc users
 sudo /sbin/initctl stop hyperion
 sudo /sbin/initctl start hyperion
+
+# Test hyperion
+hyperion-remote --effect "Rainbow swirl fast" --duration 3000
 ```
 
 <h4>Disable Hyperion</h4>
