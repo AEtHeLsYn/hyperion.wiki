@@ -1,4 +1,4 @@
-_Note: This Hyperion XBMC addon wil not work on the Raspberry Pi! The XBMC video player of the Raspberry Pi is missing the interface usedd by this addon and therefor will not work. On the Raspberry Pi, Hyperion uses dispmanx from the firmware to make screen captures._
+_Note: This Hyperion XBMC addon wil not work on the Raspberry Pi! The XBMC video player of the Raspberry Pi is missing the interface used by this addon and therefor will not work. On the Raspberry Pi, Hyperion uses dispmanx from the firmware to make screen captures._
 
 A XBMC addon is available which captures the video output and forwards image data to the Hyperion server. The addon needs to be configured with the address of the Hyperion server before it can work. Besides the basic grabbing of the playing video, no additional fancy features are available. Below are some plugin screenshots.
 
