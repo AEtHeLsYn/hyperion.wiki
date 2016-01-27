@@ -25,7 +25,7 @@ Most people connect their led string directly to the GPIO of the Raspberry Pi. T
 ![GPIO adapter](gpio-adapter-3.jpg)
 
 <h4>Universal Serial Bus</h4>
-AdaLight, Lightpack, Paintpack, and SEDU connect through the USB. There are differences in the actual communication protocol. For all connection is straight forward; plug in and "Go Go Go".
+AdaLight, Lightpack, Paintpack, Lightberry (USB version) and SEDU connect through the USB. There are differences in the actual communication protocol. For all connection is straight forward; plug in and "Go Go Go".
 
 <h4>UART</h4>
 **DISCLAIMER: THE CURRENT SOLUTION IS NOT YET STABLE AND CONTAINS NOTICABLE GLITCHES**
