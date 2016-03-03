@@ -8,7 +8,13 @@ On the left-side of the application-window the configuration of the led's around
 Application components can be disabled by completely removing their configuration block or by commenting them entirely.
 
 [HyperCon.jar](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon.jar)
+
 [HyperCon_ssh.jar](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon_ssh.jar)
+
+```bash
+# Start HyperCon on linux
+java -jar ./HyperCon.jar
+```
 
 ![Main screen](hypercon_mainscreen_01.jpg)
 
