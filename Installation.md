@@ -22,13 +22,17 @@ The installation of hyperion consists of several steps:
 1. installation of the hyperiond and hyperion-remote (default installed to '/usr/bin').
 2. configuration file for the hyperion daemon (default file '/etc/hyperion.config.json').
 3. add hyperiond as a os-service 
+
 + on initctl: "hyperion.conf" in '/etc/init'
 + on init.d: "hyperion" in '/etc/init.d'
 + on systemd: "hyperion.service" in '/etc/systemd/system'.
+
 4. start the hyperion service 
+
 + on initctl: 'initctl start hyperion'
 + on init.d: 'service hyperion start'
 + on systemd: 'service hyperion start'
+
 5.Raspbery Pi only: add "dtparam=spi=on" to your config.txt (reboot required)
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
