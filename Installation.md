@@ -8,12 +8,7 @@ Hyperion make use of some external libraries.
 * The libusb libraries are needed for certain devices.
 * Default set of CA-certificates to allow download from github.
 
-All of these can be installed using the following command:
-```
-sudo apt-get update
-sudo apt-get install libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 ca-certificates
-```
-_Note: On XBian I got an error complaining about locale stuff. After running 'sudo dpkg-reconfigure locales' I still got the error, but at least the installation of packages continued. :-S_
+All of these would be installed through the installation script.
 
 In almost all cases is it important, before running the install, to make sure 'boblight' is disabled. Hyperion and boblight most likely use the same device which leads to a conflict if both are on. Boblight can be disabled in the Raspbmc settings menu. 
 To temporarily disable boblight run (boblight will restart on reboot):
@@ -21,36 +16,29 @@ To temporarily disable boblight run (boblight will restart on reboot):
 sudo /sbin/initctl stop boblight
 ```
 
-<h4>Enable spi</h4>
-On some distribution, like XBian and Rapsbian, the spidev needs to be enabled if you have your leds attached to SPI. If you don't need SPI to work, you can leave this step and remove the modprobe line from /etc/init/hyperion.conf later on.
-
-Remove the spidev from the blacklist by placing a '#' in front of the spi module entry:
-```Shell
-xbian@xbian ~ $ sudo nano /etc/modprobe.d/raspi-blacklist.conf
-xbian@xbian ~ $ cat /etc/modprobe.d/raspi-blacklist.conf
-# blacklist spi and i2c by default (many users don't need them)
-
-#blacklist spi-bcm2708
-blacklist i2c-bcm2708
-xbian@xbian ~ $ 
-```
-
 <h4>Deployment</h4>
 The installation of hyperion consists of several steps:
 
 1. installation of the hyperiond and hyperion-remote (default installed to '/usr/bin').
 2. configuration file for the hyperion daemon (default file '/etc/hyperion.config.json').
-3. add hyperiond as a os-service (default hyperion.conf in '/etc/init').
-4. start the hyperion service ('initctl start hyperion').
+3. add hyperiond as a os-service 
+- on initctl: "hyperion.conf" in '/etc/init'
+- on init.d: "hyperion" in '/etc/init.d'
+- on systemd: "hyperion.service" in '/etc/systemd/system'.
+4. start the hyperion service 
+- on initctl: 'initctl start hyperion'
+- on init.d: 'service hyperion start'
+- on systemd: 'service hyperion start'
+5.Raspbery Pi only: add "dtparam=spi=on" to your config.txt (reboot required)
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
+Note: You need root privileges to install hyperion.
 ```
-wget -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
-sudo sh ./install_hyperion.sh
+wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh && sudo sh ./install_hyperion.sh
 ```
-If wget is not available or not working, you can us cUrl instead:
+If "wget" is not available or not working (OpenELEC), you can us cUrl instead:
 ```
-curl -L -O https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
+curl -# -k -L --output install_hyperion.sh --get https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && sudo sh ./install_hyperion.sh
 ```
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information.
 
@@ -63,11 +51,11 @@ hyperion-remote --priority 50 --color red --duration 5000
 <h4>Restart Hyperion</h4>
 If you want to change the hyperion config for example you can use the following command. `restart` is also a valid option.
 ```
-# Raspbian users
-sudo /usr/sbin/service hyperion stop
-sudo /usr/sbin/service hyperion start
+# Raspbian(wheezy/jessie)/OSMC users
+sudo service hyperion stop
+sudo service hyperion start
 
-# Raspbmc users
+# Raspbmc/Xbian users
 sudo /sbin/initctl stop hyperion
 sudo /sbin/initctl start hyperion
 
@@ -76,8 +64,38 @@ hyperion-remote --effect "Rainbow swirl fast" --duration 3000
 ```
 
 <h4>Disable Hyperion</h4>
-The script in /etc/init will start Hyperion on each boot. If you want to disable Hyperion or switch back to Boblight simply stop Hyperion and delete this script:
+The system depending scripts will start Hyperion on each boot. If you want to disable Hyperion or switch back to Boblight simply stop Hyperion and delete the script:
+
+On OpenELEC
+```
+killall hyperiond
+sed -i "/hyperiond/d" /storage/.config/autostart.sh
+```
+On Raspbian Wheezy/Debian 7 and other init.d driven systems
+```
+sudo /usr/sbin/service hyperion stop
+sudo update-rc.d -f hyperion remove
+sudo rm -v /etc/init.d/hyperion
+```
+On Xbian/Ubuntu 14.04 and other initctl driven systems
 ```
 sudo /sbin/initctl stop hyperion
 rm /etc/init/hyperion.conf
+initctl reload-configuration
+```
+On Raspbian Jessie/OSMC/Debian 8 and other systemd driven systems
+```
+sudo service hyperion stop
+sudo systemctl disable hyperion.service
+rm -v /etc/systemd/system/hyperion.service
+```
+<h4>Remove Hyperion</h4>
+It is possible to remove Hyperion completely from your system. Just use the remove_hyperion.sh (Backup you config if necessary!)
+Use the following command
+```
+wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/remove_hyperion.sh && chmod +x remove_hyperion.sh && sudo sh ./remove_hyperion.sh
+```
+For OpenELEC and other systems that can´t use "wget"
+```
+curl -# -k -L --output remove_hyperion.sh --get https://raw.github.com/tvdzwan/hyperion/master/bin/remove_hyperion.sh && sudo sh ./remove_hyperion.sh
 ```

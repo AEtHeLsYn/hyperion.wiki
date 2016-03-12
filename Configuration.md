@@ -7,9 +7,7 @@ The tool simplifies the process of defining a correct basic configuration file. 
 On the left-side of the application-window the configuration of the led's around the TV can be configured. On the right-side an example is rendered of the TV setup. The image used can be selected by clicking on the TV with the right-mouse button.
 Application components can be disabled by completely removing their configuration block or by commenting them entirely.
 
-[HyperCon.jar](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon.jar)
-
-[HyperCon_ssh.jar](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon_ssh.jar)
+[Get the latest HyperCon.jar](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon.jar)
 
 ```bash
 # Start HyperCon on linux

@@ -1,55 +1,8 @@
 # Install Hyperion on OSMC
-##Preparing your system##
-**Download OSMC updates**
-
-`sudo apt-get update`
-
-**Install OSMC updates**
-
-`sudo apt-get upgrade`
-
-**Install pre-requisite packages**
-
-`sudo apt-get install git libqtcore4 libqtgui4 libqt4-network libusb-1.0-0 libprotobuf9 ca-certificates`
-
-##Installing Hyperion##
-
-**Download Hyperion**
-
-_This may fail when your systemtime is not correct! Check the system time before downloading Hyperion by running this:_
-
-`date`
-
-If the date is accurate, then run this to download Hyperion:
-
-`wget -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh`
-
-**Install hyperion**
-
-`sudo sh ./install_hyperion.sh`
-
-**Hyperion.config.json in /etc**
-
-Open the hyperion.config.json document in the command line text editor:
-
-`sudo nano /etc/hyperion.config.json`
-
-If the file is empty, download this [file](http://pastebin.com/download.php?i=D1RSLtzJ), copy its contents with Ctrl-C (Cmd-C on Mac), and use Ctrl-V (Cmd-V on Mac) to paste them into the command line text editor opened above. Press press Alt+O (Ctrl-O on Mac) to save, and Alt-X (Ctrl-X) to close, the document.
-
-**Enable GPIO's:**
-
-Enter this command:
-
-`sudo nano /boot/config.txt`
-
-Add this text to the end of the document, and then press Alt+O (Ctrl-O on Mac) to save, and Alt-X (Ctrl-X) to close, the document.
-
-`dtparam=spi=on`
-
-Hyperion should now be installed! To manually control your light strip with a remote, follow the additional instructions below.
-
+Just use the install script
 
 # Exta buttons on remote to control lights / change static colour
+**Note - this will done by install script too, note that it is not possible for users with PWM driven leds (need root for access) ** 
 
 **Make OSMC user boot hyperion instead of sudo/root user**
 
@@ -62,11 +15,8 @@ Now everytime we boot it automaticly boots as sudo/root user, we dont want that 
 
 apt-get install psmisc
 
-**We remove the hyperion symoblic link at**
 
-/etc/init.d
-
-**Next we create hyperion.service file and put that in /etc/systemd/system (this wil open hyperion as OSMC user every boot) (below the content of hyperion.service)**
+**Next we change the hyperion.service file in /etc/systemd/system (this wil open hyperion as OSMC user every boot) (below the content of hyperion.service)**
 ```
 [Unit]
 Description=Hyperion
