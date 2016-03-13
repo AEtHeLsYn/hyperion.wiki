@@ -1,16 +1,27 @@
-This driver **only** works for the Raspberry Pi 1 (A and B model), the Raspberry Pi 2 will probably be supported later, other models are not supported yet!
+The "ws2812b" driver **only** works for the Raspberry Pi 1 (A and B model).
+
+The newly merged "ws281x" driver  works for Raspberry Pi 1,2 and 3
 
 ### Configuration
 
 You can use the special driver for Ws2812b to run compatible leds.
 Config Tool is available:
 [HyperCon](https://raw.github.com/tvdzwan/hypercon/master/deploy/HyperCon.jar)
-The device-config should look like that:
+The device-config for the original led device should look like this:
 
     "device" :
 	{
 		"name"       : "MyPi",
 		"type"       : "ws2812b",
+		"colorOrder" : "rgb"
+	},
+
+The device-config for the NEW led device that support RPi 1,2,3 should look like this:
+
+    "device" :
+	{
+		"name"       : "MyPi",
+		"type"       : "ws281x",
 		"colorOrder" : "rgb"
 	},
 
@@ -20,9 +31,11 @@ The device-config should look like that:
 
 Connect the data line of the leds to the pin 12 (GPIO 18) of your raspberry pi, most people put a resistor (R* in the graphic) (100-300 Ohm) between the leds and the pi for less ringing.
 
+This simple wiring isn't guaranteed to work for everyone. The ws2812b specifications state that the logic "high" signal needs to be > 0.7*VCC which is 3.5v. The Pi's GPIO pins will only output 3.3v so this will be close enough for some users, but is not guaranteed. To do it properly, you should use a level shifter on the data line or drop the LED strip's VCC to 4.7V.
+
 ### Known problems
 
-This driver uses the same hardware as the audio out of the RPi, they **can not** work at the same time since the share the same output data line!
+These drivers uses the same hardware as the audio out of the RPi, they **can not** work at the same time since the share the same output data line!
 
 ### More information
 
