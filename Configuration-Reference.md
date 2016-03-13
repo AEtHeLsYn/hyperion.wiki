@@ -1,0 +1,138 @@
+This is partly a placeholder whilst we formally document all of the configuration options.
+I have grabbed all the config options I could find from the source so we can document them
+
+
+###blackborderConfig
++ borderFrameCnt
++ maxInconsistentCnt
++ blurRemoveCnt
++ mode
++ threshold
+
+###effect engine
++ paths
+
+###Device
++ bgr-output
++ colorOrder
+
+###transformConfig
++ id
++ red
++ green
++ blue
++ hsv
+
+###colorConfig
++ transform
++ gamma
++ blacklevel
++ whitelevel
+
+###hsvConfig
++ saturationGain
++ valueGain
+
+###ledConfig
++ hscan
++ vscan
+
+###hscanConfig
++ minimum
++ maximum
+
+###vscanConfig
++ minimum
++ maximum
+
+###smoothingConfig
++ type
++ time_ms
++ updateFrequency
++ updateDelay
+
+###forwarderConfig
++ json
++ proto
+
+#Device Specific Configuration
+###adalight, adalightapa102, ambiled
++ output
++ rate
++ delayAfterConnect
+
+###lpd6803,ldp6803,lpd8806,ldp8806,p9813,apa102,sedu
++ output
++ rate
+
+###ws2801,lightberry
++ output - SPI device to write to
++ rate - bit rate of SPI clock
++ latchtime - how long to pause after writing 1 full update
+
+###tinkerforge
++ output
++ port
++ uid
++ rate
+
+###rawhid
++ delayAfterConnect
++ VID
++ PID
+
+###lightpack
++ output
+
+###paintpack
++ delayAfterConnect
++ VID
++ PID
+
+###piblaster
++ output
++ assignment
+
+
+###multi-lightpack,multi_lightpack
++ none
+
+###hyperion-usbasp-ws2801,hyperion-usbasp-ws2812
++ none
+
+###philipshue
++ output
++ username
++ switchOffOnBlack
++ transitiontime
++ lightIds
+
+###test
++ output - path to the text file which will have led data written to
+
+###fadecandy
++ output
++ port
++ channel
+
+###udp
++ output - the target IP address or hostname
++ rate - the max bits per second to send (unimplemented)
++ protocol - 3 different protocols are supported (0,1,2). details coming soon
++ maxpacket - specifies the maximum UDP packet size
+
+###tpm2
++ output
++ rate
+
+###atmo
++ output
+
+###ws2812b
++ none
+
+###ws281x
++ gpio
++ leds
++ freq
++ dmanum
