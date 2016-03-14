@@ -2,6 +2,22 @@ This is partly a placeholder whilst we formally document all of the configuratio
 I have grabbed all the config options I could find from the source so we can document them
 
 #General Configuration
+###XBMC/Kodi integration
++ xbmcAddress
++ xbmcTcpPort
++ grabVideo
++ grabPictures
++ grabAudio
++ grabMenu
++ grabScreensaver
++ enable3DDetection
+
+###bootsequence
++ effect
++ duration_ms
++ priority
++ color
+
 ###blackborderConfig
 + borderFrameCnt
 + maxInconsistentCnt
