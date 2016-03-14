@@ -20,3 +20,5 @@ node matrix-config.js -w 32 -h 8 -s bottom-right > leds.json
 ```
 
 I think usually matrices have alternating row directions (snake) so I used is as default. If your matrix has rows going same direction use option `--parallel`.
+
+Update 2016-03-14: I just fixed a bug which caused invalid hscan and vscan values. If someone used this before today, please create your config again. :)
