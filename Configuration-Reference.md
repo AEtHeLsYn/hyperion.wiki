@@ -1,7 +1,7 @@
 This is partly a placeholder whilst we formally document all of the configuration options.
 I have grabbed all the config options I could find from the source so we can document them
 
-
+#General Configuration
 ###blackborderConfig
 + borderFrameCnt
 + maxInconsistentCnt
@@ -54,6 +54,52 @@ I have grabbed all the config options I could find from the source so we can doc
 ###forwarderConfig
 + json
 + proto
+
+#Grabber Configuration
+###framegrabber
++ width
++ height
++ frequency_Hz
++ priority
+
+###grabber-v4l2
++ device
++ input
++ standard
++ pixelFormat
++ width
++ height
++ frameDecimation
++ sizeDecimation
++ redSignalThreshold
++ greenSignalThreshold
++ blueSignalThreshold
++ priority
++ mode
++ cropLeft
++ cropRight
++ cropTop
++ cropBottom
+
+###amlgrabber
++ width
++ height
++ frequency_Hz
++ priority
+
+###framebuffergrabber
++ device
++ width
++ height
++ frequency_Hz
++ priority
+
+###osxgrabber
++ display
++ width
++ height
++ frequency_Hz
++ priority
 
 #Device Specific Configuration
 ###adalight, adalightapa102, ambiled
