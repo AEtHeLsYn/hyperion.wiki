@@ -12,7 +12,7 @@ The settings options in your Hyperion configuration file are as follows:
 
 ```
 ....
-"output"     : "239.15.18.2",           <-- Your Orb multicast group IP address, should match that of your Orb
+"output"     : "239.15.18.2",   <-- Your Orb multicast group IP address, should match that of your Orb
 "transitiontime"     : 0, 		<-- not used / required but may allow for future delay configuration
 "port"     : 49692,		  		<-- Default multicast port, should match that of your Orb
 "numLeds"     : 24,		  		<-- Number of leds per Orb, should match that of your Orb
