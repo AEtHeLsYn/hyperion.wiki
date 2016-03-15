@@ -41,7 +41,7 @@ So you can define several Orb IDs in the orbIds setting from earlier and in the 
 
 ```
 .....
-"output"     : "239.15.18.2",           <-- Your Orb multicast group IP address, should match those of your Orb
+"output"     : "239.15.18.2",   <-- Your Orb multicast group IP address, should match that of your Orb
 "transitiontime"     : 0, 		<-- not used / required but may allow for future delay configuration
 "port"     : 49692,		  		<-- Default multicast port, should match those of your Orb
 "numLeds"     : 24,		  		<-- Number of leds per Orb
@@ -71,4 +71,4 @@ It consists of a Particle Photon (Arduino-ish with WiFi) and Neopixel led ring w
 
 http://forum.team-mediaportal.com/threads/diy-atmoorb-a-hue-like-mood-lamp-based-on-particle-photon-with-neopixel-tutorial-added.131901/
 
-You can skip the Mediaportal part there as Hyperion will be controlling it in this case
+You can skip the AtmoLight setup part there as Hyperion will be controlling it in this case
