@@ -23,8 +23,18 @@ The device-config for the NEW led device that support RPi 1,2,3 should look like
 		"name"       : "MyPi",
 		"type"       : "ws281x",
 		"colorOrder" : "grb",
-                "leds"       : 107
+		"leds"       : 107
 	},
+
+### Additional device parameters
+
+In addition to "colorOrder" and "leds", the "ws281x" device has the following parameters (listed here with their defaults):
+
+		"gpio"   : 18,
+		"dmanum" : 5,
+		"freq"   : 800000,
+
+The RPi 2 and 3 both have two pins capable of PWM, BCM 18 (default) and BCM 12.  The default pin (18) overlaps with the on-board audio jack, so on-board audio has to be disabled (HDMI audio should still work).  But pin 12 doesn't have this problem.  However, as of this writing, we have no confirmation that anybody has test pin 12.  If you get it to work, please update this wiki.
 
 ### Hardware setup
 ![Raspberry Pi 2 40 Pin Connection to ws2812b](https://cloud.githubusercontent.com/assets/129956/6201128/8d039fb0-b498-11e4-9500-7b68430a2784.png)
