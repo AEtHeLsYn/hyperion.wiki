@@ -22,7 +22,8 @@ The device-config for the NEW led device that support RPi 1,2,3 should look like
 	{
 		"name"       : "MyPi",
 		"type"       : "ws281x",
-		"colorOrder" : "rgb"
+		"colorOrder" : "grb",
+                "leds"       : 107
 	},
 
 ### Hardware setup
