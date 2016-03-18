@@ -14,7 +14,49 @@ This works great with an ESP8266 based led string receiver like this: https://gi
 This listens on the specified UDP port and is compatible with protocol 0 above
 
 ## json message forwarding
-To be documented
+Hyperion receives JSON formatted messages to control hyperion.
+You can control e.g. color settings, effects, static color or retrieve information like "which effects are available".
+
+If you want to control multiple hyperions (exactly: hyperiond binary) with one e.g. android app or hyperion-remote you can use JSON message forwarding.
+
+
+### Configuration:
+All incomming messages are retrieved by jsonserver:
+```
+"jsonServer" : { "port" : 19444	},
+```
+
+This messages will be forwarded to any host defined by "forwarder":
+```
+"forwarder" : {
+  json : ["127.0.0.1:20444" , "192.168.178.1:19444"]
+},
+```
+Multiple destinations are comma separated like the example above.
+
+Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion protoserver, boblight or system services.
+
 
 ## protobuffer forwarding
-To be documented
+
+Hyperion receives (google-) ProtoBuffer  messages to show "ambi light". Proto-Messages mainly used for sending image frames (/screenshots) from a sender (a grabber like hyperion-v4l2) to hyperion daemon (hyperiond).
+
+If you want to control multiple hyperions (exactly: hyperiond binary) with one e.g. android app or hyperion-remote you can use JSON message forwarding.
+
+
+### Configuration:
+All incomming messages are retrieved by jsonserver:
+```
+"jsonServer" : { "port" : 19444	},
+```
+
+This messages will be forwarded to any host defined by "forwarder":
+```
+"forwarder" : {
+  json : ["127.0.0.1:20445" , "192.168.178.1:19445"]
+},
+```
+Multiple destinations are comma separated like the example above.
+
+Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion jsonserver, boblight or system services.
+
