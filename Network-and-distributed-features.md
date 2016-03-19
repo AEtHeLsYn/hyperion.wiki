@@ -62,9 +62,9 @@ The below configuration example snippet has 3 Hyperion instances involved where 
 },
 ```
 
-The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host (192.168.178.88) which should have their own configuration. Multiple destinations are comma separated like the example above.
+The other two instances of Hyperion are on localhost (127.0.0.1) and the other on a remote host (192.168.178.88) which should have their own configuration. Multiple destinations are comma separated like the example above.
 
 ### Forwarding troubleshooting
 
-- Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion jsonserver, boblight or system services.
+- Please keep an eye on the ports. Avoid using same ports for different Hyperion instances on localhost. Also don't use ports that are used by other services like Hyperion JSON server, Boblight or system services.
 
