@@ -22,7 +22,7 @@ So if you want to control multiple Hyperion instances as one for instance via an
 
 ### Forwarding example #1 - ProtoBuffer and JSON forwarding combined
 
-The below configuration example snippet has 3 Hyperion instances involved where one has with this configuration and will forward both ProtoBuffer and JSON messages to 2 other instances
+The below configuration example snippet has 3 Hyperion instances involved where one has this configuration and will forward both ProtoBuffer and JSON messages to 2 other instances.
 
 ```
 "protoServer" : 
