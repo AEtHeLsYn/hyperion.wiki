@@ -5,7 +5,7 @@ Hyperion now supports a number of options to communicate with LEDs over a networ
 See [Hyperion-remote](https://github.com/tvdzwan/hyperion/wiki/Android-remote) for more details.
 You can also open your own TCP connection to drive Hyperion.
 
-## UDP led device support
+## UDP LED device support
 Hyperion supports a UDP based led device type. LED data is simply sent as udp packets to a unicast or multicast address.
 Protocol 0 simply sends raw led data in RGBRGB in binary
 Protocol 2 uses a basic header to specify the starting led number in case you exceed the MTU
