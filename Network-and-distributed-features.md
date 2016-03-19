@@ -1,6 +1,6 @@
 Hyperion now supports a number of options to communicate with LEDs over a network as well as more complex distributed multi-instance deployments
 
-## Control hyperion using the JSON interface
+## Control Hyperion using the JSON interface
 
 See [Hyperion-remote](https://github.com/tvdzwan/hyperion/wiki/Android-remote) for more details.
 You can also open your own TCP connection to drive Hyperion.
