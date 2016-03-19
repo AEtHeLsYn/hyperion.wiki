@@ -13,50 +13,60 @@ This works great with an ESP8266 based led string receiver like this: https://gi
 ## UDP listener "effect"
 This listens on the specified UDP port and is compatible with protocol 0 above
 
-## json message forwarding
-Hyperion receives JSON formatted messages to control hyperion.
-You can control e.g. color settings, effects, static color or retrieve information like "which effects are available".
+## Google ProtoBuffer and JSON message forwarding
 
-If you want to control multiple hyperions (exactly: hyperiond binary) with one e.g. android app or hyperion-remote you can use JSON message forwarding.
+Hyperion receives [ProtoBuffer](https://developers.google.com/protocol-buffers/) and JSON messages and has the option to forward those to other Hyperiond daemons be it local or on a remote network.
 
+So if you want to control multiple Hyperion instances as one for instance via android app or hyperion-remote you can use ProtoBuffer and/or JSON message forwarding.
 
-### Configuration:
-All incomming messages are retrieved by jsonserver:
+### Forwarding example #1 - ProtoBuffer and JSON forwarding combined
+
+The below configuration example snippet has 3 Hyperiond daemons involved where one has with this configuration and will forward both ProtoBuffer and JSON messages to 2 other instances
+
 ```
-"jsonServer" : { "port" : 19444	},
-```
-
-This messages will be forwarded to any host defined by "forwarder":
-```
-"forwarder" : {
-  json : ["127.0.0.1:20444" , "192.168.178.1:19444"]
+"protoServer" : 
+{
+     "port" : 19445
+},
+....
+"jsonServer" : 
+{
+    "port" : 19444
+},
+....
+"forwarder" :
+{
+    "proto" : [ "127.0.0.1:20445","192.168.178.88:19445" ],
+    "json"  : [ "127.0.0.1:20444","192.168.178.88:19444" ]
 },
 ```
-Multiple destinations are comma separated like the example above.
 
-Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion protoserver, boblight or system services.
+The main hyperiond instance should have a ProtoBuffer input via Kodi Hyperion addon for instance or be supplied by a standalone live capture grabber (e.g. hyperion-v4l2).
 
+The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host (192.168.178.88) which should have their own configuration.
 
-## protobuffer forwarding
+Multiple destinations are comma separated like in the example above.
 
-Hyperion receives (google-) ProtoBuffer  messages to show "ambi light". Proto-Messages mainly used for sending image frames (/screenshots) from a sender (a grabber like hyperion-v4l2) to hyperion daemon (hyperiond).
+### Forwarding example #2 - JSON forwarding only
 
-If you want to control multiple hyperions (exactly: hyperiond binary) with one e.g. android app or hyperion-remote you can use JSON message forwarding.
+The below configuration example snippet has 3 Hyperiond daemons involved where one has with this configuration and will forward JSON messages to 2 other instances.
 
-
-### Configuration:
-All incomming messages are retrieved by jsonserver:
 ```
-"jsonServer" : { "port" : 19444	},
-```
-
-This messages will be forwarded to any host defined by "forwarder":
-```
+"jsonServer" : 
+{
+    "port" : 19444
+},
+....
 "forwarder" : {
   json : ["127.0.0.1:20445" , "192.168.178.1:19445"]
 },
 ```
+
+The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host which should have their own configuration.
+
 Multiple destinations are comma separated like the example above.
 
-Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion jsonserver, boblight or system services.
+### Forwarding troubleshooting
+
+- Please keep an eye on the ports. Avoid using same ports for different hyperiond on localhost. Also don't use ports that are used by other services like hyperion jsonserver, boblight or system services.
 
