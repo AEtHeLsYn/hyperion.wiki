@@ -198,3 +198,11 @@ I have grabbed all the config options I could find from the source so we can doc
 + leds
 + freq
 + dmanum
+
+###AtmoOrb
++ output
++ transitiontime
++ port
++ numLeds
++ orbIds
++ switchOffOnBlack
