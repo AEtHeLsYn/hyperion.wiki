@@ -16,7 +16,7 @@ This listens on the specified UDP port and is compatible with protocol 0 above
 
 ## Google ProtoBuffer and JSON message forwarding
 
-Hyperion receives [ProtoBuffer](https://developers.google.com/protocol-buffers/) and JSON messages and has the option to forward those to other Hyperiond daemons be it local or on a remote network.
+Hyperion receives [ProtoBuffer](https://developers.google.com/protocol-buffers/) and JSON messages and has the option to forward those to other Hyperion instances be it local or on a remote network.
 
 So if you want to control multiple Hyperion instances as one for instance via android app or hyperion-remote you can use ProtoBuffer and/or JSON message forwarding.
 
