@@ -49,7 +49,7 @@ Multiple destinations are comma separated like in the example above.
 
 ### Forwarding example #2 - JSON forwarding only
 
-The below configuration example snippet has 3 Hyperion instances involved where one has with this configuration and will forward JSON messages to 2 other instances.
+The below configuration example snippet has 3 Hyperion instances involved where one has this configuration and will forward JSON messages to 2 other instances.
 
 ```
 "jsonServer" : 
