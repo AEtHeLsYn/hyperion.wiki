@@ -44,7 +44,6 @@ The below configuration example snippet has 3 Hyperiond daemons involved where o
 The main hyperiond instance should have a ProtoBuffer input via Kodi Hyperion addon for instance or be supplied by a standalone live capture grabber (e.g. hyperion-v4l2).
 
 The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host (192.168.178.88) which should have their own configuration.
-
 Multiple destinations are comma separated like in the example above.
 
 ### Forwarding example #2 - JSON forwarding only
@@ -63,7 +62,6 @@ The below configuration example snippet has 3 Hyperiond daemons involved where o
 ```
 
 The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host which should have their own configuration.
-
 Multiple destinations are comma separated like the example above.
 
 ### Forwarding troubleshooting
