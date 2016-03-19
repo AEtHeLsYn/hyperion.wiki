@@ -61,8 +61,7 @@ The below configuration example snippet has 3 Hyperiond daemons involved where o
 },
 ```
 
-The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host which should have their own configuration.
-Multiple destinations are comma separated like the example above.
+The other two instances of Hyperiond are on localhost (127.0.0.1) and the other on a remote host which should have their own configuration. Multiple destinations are comma separated like the example above.
 
 ### Forwarding troubleshooting
 
