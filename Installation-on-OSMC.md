@@ -1,6 +1,9 @@
 # Install Hyperion on OSMC
-Just use the install script
-
+Just use the install script with the following command
+```
+wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
+sudo sh ./install_hyperion.sh WS281X
+```
 # Exta buttons on remote to control lights / change static colour
 **Note - this will done by install script too, note that it is not possible for users with PWM driven leds (need root for access) ** 
 
