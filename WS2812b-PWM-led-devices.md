@@ -30,11 +30,13 @@ The device-config for the NEW led device that support RPi 1,2,3 should look like
 
 In addition to "colorOrder" and "leds", the "ws281x" device has the following parameters (listed here with their defaults):
 
-		"gpio"   : 18,
-		"dmanum" : 5,
-		"freq"   : 800000,
+		"gpio"       : 18,
+		"dmanum"     : 5,
+		"freq"       : 800000,
+		"pwmchannel" : 0,
 
-The RPi 2 and 3 both have three pins capable of PWM, BCM **18** (default), BCM **12** and BCM **13**.  The default pin (18) overlaps with the on-board audio jack, so on-board audio has to be disabled (HDMI audio should still work).  But pin 12 doesn't have this problem.  All three pins have been verified to work with WS2812B leds.  However, BCM 13 is on the other PWM channel (1) which the library supports, but currently the driver doesn't expose as a parameter.
+
+The RPi 2 and 3 both have three pins capable of PWM, BCM **18** (default, channel 0), BCM **12** (channel 0) and BCM **13** (channel 1).  All three pins have been verified to work with WS2812B LEDs and with the ws281x driver.  However, both PWM channels are used by the Pi's on-board analog audio, so you have the problem outlined below no matter which pin you choose.
 
 ### Hardware setup
 ![Raspberry Pi 2 40 Pin Connection to ws2812b](https://cloud.githubusercontent.com/assets/129956/6201128/8d039fb0-b498-11e4-9500-7b68430a2784.png)
@@ -46,7 +48,8 @@ This simple wiring isn't guaranteed to work for everyone. The ws2812b specificat
 
 ### Known problems
 
-These drivers uses the same hardware as the audio out of the RPi, they **can not** work at the same time since the share the same output data line!
+These drivers uses the same hardware (PWM channels) as the analog audio out of the RPi, they **can not** work at the same time since the share the same output data line!  If you don't direct the audio to the HDMI port or otherwise disable the analog audio, you'll get random nonsense on your LEDs.
+
 If you want to use a ws2812 without tying up a USB port you may want to consider a SPI to ws2812 converter.
 Arduino (atmega328) sketch here: https://github.com/penfold42/stuff/blob/master/WS2801_to_2812_josh.ino
 
