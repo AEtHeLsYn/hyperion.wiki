@@ -17,7 +17,7 @@ sh ./install_hyperion.sh WS281X
 If you use SPI LEDs (WS2801, APA102, LPDXXXX, ...: Just use the install script with the following command
 ```
 curl -L --output install_hyperion.sh --get https://raw.githubusercontent.com/tvdzwan/hyperion/master/bin/install_hyperion.sh
-sh ./install_hyperion.sh WS281X
+sh ./install_hyperion.sh
 ```
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information. When you create a configuration file for your setup **be sure to update the path to the effects to '/storage/hyperion/effects'** as this path defaults to the normal installation location on other platforms.
 
