@@ -37,12 +37,16 @@ The installation of hyperion consists of several steps:
 
 All these steps are wrapped into a single installation script available from the github repository (bin/install_hyperion.sh). This will download and perform the above mentioned steps.
 Note: You need root privileges to install hyperion.
+
+If you use PWM LEDs (WS281X): Just use the install script with the following command
 ```
-wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh && sudo sh ./install_hyperion.sh
+wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
+sudo sh ./install_hyperion.sh WS281X
 ```
-If "wget" is not available or not working (OpenELEC), you can us cUrl instead:
+If you use SPI LEDs (WS2801, APA102, LPDXXXX, ...: Just use the install script with the following command
 ```
-curl -# -k -L --output install_hyperion.sh --get https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && sudo sh ./install_hyperion.sh
+wget -nv -N https://raw.github.com/tvdzwan/hyperion/master/bin/install_hyperion.sh && chmod +x install_hyperion.sh
+sudo sh ./install_hyperion.sh
 ```
 Note that the installed configuration file may need some changes dependent on your hardware setup. See the [configuration page](configuration) for more information.
 
