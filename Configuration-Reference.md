@@ -169,7 +169,10 @@ I have grabbed all the config options I could find from the source so we can doc
 + transitiontime
 + lightIds
 
-###test
+###file
++ output - path to the text file which will have led data written to. default is /dev/null
+
+###test (renamed to "file" in recent builds)
 + output - path to the text file which will have led data written to
 
 ###fadecandy
@@ -194,10 +197,11 @@ I have grabbed all the config options I could find from the source so we can doc
 + none
 
 ###ws281x
-+ gpio
-+ leds
-+ freq
-+ dmanum
++ gpio - which GPIO pin the strip is attached to. defaults to 18
++ leds - maximum number of leds this driver supports - defaults to 256
++ freq - some older LEDs only supported 400kHZ signalling
++ dmanum - which DMA channel to use. be very careful you dont stomp on an already allocated dma channel
++ invert - if != 0, inverts the signal on the GPIO to support an inverting level shifter
 
 ###AtmoOrb
 + output
