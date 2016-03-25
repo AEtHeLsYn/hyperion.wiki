@@ -1,6 +1,6 @@
-For installation on a RPi running OpenELEC see [here](Installation-on-OpenELEC).
+For installation on OpenELEC see [here](Installation-on-OpenELEC).
 
-For installation on a RPi running OSMC see [here](Installation-on-OSMC).
+For installation on OSMC see [here](Installation-on-OSMC).
 
 <h4>Prerequisites</h4>
 Hyperion make use of some external libraries.
