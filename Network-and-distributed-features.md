@@ -1,9 +1,14 @@
 Hyperion now supports a number of options to communicate with LEDs over a network as well as more complex distributed multi-instance deployments
 
 ## Control Hyperion using the JSON interface
-
 See [Hyperion-remote](https://github.com/tvdzwan/hyperion/wiki/Android-remote) for more details.
 You can also open your own TCP connection to drive Hyperion.
+
+## Simulated LED device
+Don't have real LEDs yet ?
+Want to test your custom led layout config ?
+Hypersim can run on another host and displays on screen the LEDs position AND by configuring Hyperion to send led data you can watch it live.
+See [hypersim]https://github.com/redPanther/hypersim)
 
 ## UDP LED device support
 Hyperion supports a UDP based led device type. LED data is simply sent as udp packets to a unicast or multicast address.
@@ -67,4 +72,3 @@ The other two instances of Hyperion are on localhost (127.0.0.1) and the other o
 ### Forwarding troubleshooting
 
 - Please keep an eye on the ports. Avoid using same ports for different Hyperion instances on localhost. Also don't use ports that are used by other services like Hyperion JSON server, Boblight or system services.
-
