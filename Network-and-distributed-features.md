@@ -7,6 +7,7 @@ You can also open your own TCP connection to drive Hyperion.
 ## Simulated LED device
 Don't have real LEDs yet ?
 Want to test your custom led layout config ?
+Develop effects and want to look how youe effect performs on differnt layouts (e.g. tv ambilight, matrix, stripe)?
 Hypersim can run on another host and displays on screen the LEDs position AND by configuring Hyperion to send led data you can watch it live.
 See [hypersim](https://github.com/redPanther/hypersim)
 
