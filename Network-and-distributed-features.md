@@ -8,7 +8,7 @@ You can also open your own TCP connection to drive Hyperion.
 Don't have real LEDs yet ?
 Want to test your custom led layout config ?
 Hypersim can run on another host and displays on screen the LEDs position AND by configuring Hyperion to send led data you can watch it live.
-See [hypersim]https://github.com/redPanther/hypersim)
+See [hypersim](https://github.com/redPanther/hypersim)
 
 ## UDP LED device support
 Hyperion supports a UDP based led device type. LED data is simply sent as udp packets to a unicast or multicast address.
